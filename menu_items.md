@@ -158,6 +158,15 @@ open which displays a dropdown list containing Indigo devices. Select
 the device that you would like to ping and select execute. Note: not all 
 Indigo devices support the ping function.
 
+    ```
+    ==================== Pinging device: Workshop - Fibaro RGBW ====================
+    sent "Workshop - Fibaro RGBW" ping request
+    Elem : (dict)
+         Success : true (bool)
+         TimeDelta : 20 (integer)
+    
+    ```
+
 - *Environment Path*  
   Selecting the _**Environment Path**_ menu item will cause the Indigo 
 server machines' environment path variable to be written to the event 
@@ -298,6 +307,11 @@ not all devices support status requests.
   Selecting the _**Serial Ports**_ menu item will cause a list of 
 available serial ports to be written to the Indigo events log.
 
+    ```
+    ============================= Current Serial Ports =============================
+    {u'/dev/cu.Bluetooth-Incoming-Port': u'Bluetooth-Incoming-Port'}
+    ```
+    
 - *Speak String...*  
   Selecting the _**Speak String**_ menu item will cause a dialog box to 
 open which contains a text field for use in testing strings for speech. 
