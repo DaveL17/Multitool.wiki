@@ -37,15 +37,15 @@ information to be printed to the log. The information will look
 something like this:
 
 ```
-   Multitool                       =================================================== Indigo Status Information ====================================================
-   Multitool                       Server Version: 7.1.1
-   Multitool                       API Version: 2.0
-   Multitool                       Server IP Address: localhost
-   Multitool                       Install Path: /Library/Application Support/Perceptive Automation/Indigo 7
-   Multitool                       Database: /Library/Application Support/Perceptive Automation/Indigo 7/Databases/development environment.indiDb/development environment
-   Multitool                       Port Number: 1176
-   Multitool                       Latitude and Longitude: 12.3456789/-23.4567890
-   Multitool                       Connection Good.
+=================================================== Indigo Status Information ====================================================
+Server Version: 7.1.1
+API Version: 2.0
+Server IP Address: localhost
+Install Path: /Library/Application Support/Perceptive Automation/Indigo 7
+Database: /Library/Application Support/Perceptive Automation/Indigo 7/Databases/development environment.indiDb/development environment
+Port Number: 1176
+Latitude and Longitude: 12.3456789/-23.4567890
+Connection Good.
 ```
 
 - *Color Picker...*  
@@ -55,9 +55,9 @@ open the OS X color selector, select any color, and click Execute. The
 plugin will print information about the selected color to the log:
 
 ```
-   Multitool                       Raw: 00 00 FF
-   Multitool                       Hex: #0000FF
-   Multitool                       RGB: (0, 0, 255)
+Raw: 00 00 FF
+Hex: #0000FF
+RGB: (0, 0, 255)
 ```
 
   Note: the color selector will open on the server machine and not on 
@@ -79,8 +79,8 @@ devices. Select a device and click Execute. A dictionary of the current
 device dependencies will be written to the log.
 
 ```
-   Multitool                       ================== Weather - Home Weather Dependencies ===================
-   Multitool                       Data : (dict)
+================== Weather - Home Weather Dependencies ===================
+Data : (dict)
      actionGroups : (list)
      controlPages : (list)
           Data : (dict)
@@ -115,18 +115,18 @@ Select the desired class and an inventory of the desired devices will
 be written to the Indigo log. The inventory will look something like 
 this: 
 ```
-   Multitool                       ==================================== Inventory of 'indigo.plugins' Devices =====================================
-   Multitool                       ID          Addr                  Name                                                       Last Changed       
-   Multitool                       ================================================================================================================
-   Multitool                       1317167653  [ICHATTER4]           52.45,0.04 - Almanac                                       2018-01-19 17:05:29
-   Multitool                       1577528355  [ICHATTER4]           52.45,0.04 - Astronomy                                     2018-01-19 17:05:29
-   Multitool                       681229616   [ICHATTER4]           52.45,0.04 - Hourly Forecast                               2018-01-19 17:05:29
-   Multitool                       726815807   [ICHATTER4]           52.45,0.04 - Ten Day Forecast                              2018-01-19 17:05:29
-   Multitool                       1258561130  [ICHATTER4]           52.45,0.04 - Tides                                         2018-01-19 17:05:29
-   Multitool                       679433874   [ICHATTER4]           52.45,0.04 - Weather                                       2018-01-19 17:05:29
-   Multitool                       1710896037  []                    Announcements Device - Affirmations                        2018-01-19 17:06:42
-   Multitool                       24058256    []                    Announcements Device - Salutations                         2018-01-19 17:06:42
-   Multitool                       1990702686  []                    Announcements Device - Weather                             2018-01-19 17:06:42
+==================================== Inventory of 'indigo.plugins' Devices =====================================
+ID          Addr                  Name                                                       Last Changed       
+================================================================================================================
+1317167653  [ICHATTER4]           52.45,0.04 - Almanac                                       2018-01-19 17:05:29
+1577528355  [ICHATTER4]           52.45,0.04 - Astronomy                                     2018-01-19 17:05:29
+681229616   [ICHATTER4]           52.45,0.04 - Hourly Forecast                               2018-01-19 17:05:29
+726815807   [ICHATTER4]           52.45,0.04 - Ten Day Forecast                              2018-01-19 17:05:29
+1258561130  [ICHATTER4]           52.45,0.04 - Tides                                         2018-01-19 17:05:29
+679433874   [ICHATTER4]           52.45,0.04 - Weather                                       2018-01-19 17:05:29
+1710896037  []                    Announcements Device - Affirmations                        2018-01-19 17:06:42
+24058256    []                    Announcements Device - Salutations                         2018-01-19 17:06:42
+1990702686  []                    Announcements Device - Weather                             2018-01-19 17:06:42
 ```
 - *Device Last Comm*  
   Selecting the _**Device Last Comm**_ menu item will cause a complete 
@@ -135,19 +135,19 @@ about the last known server communication (most recent comm listed
 first).
 
 ```
-   Multitool                       =================================== Device Last Successful Comm ====================================
-   Multitool                       ID            Name                                                       Last Comm Success
-   Multitool                       ====================================================================================================
-   Multitool                       1149686816    Grant Park - Weather                                       2018-01-19 17:06:43
-   Multitool                       1710896037    Announcements Device - Affirmations                        2018-01-19 17:06:42
-   Multitool                       24058256      Announcements Device - Salutations                         2018-01-19 17:06:42
-   Multitool                       1990702686    Announcements Device - Weather                             2018-01-19 17:06:42
-   Multitool                       1091023953    new device 1                                               2018-01-19 17:06:42
-   Multitool                       1103484845    Image Downloader                                           2018-01-19 17:05:33
-   Multitool                       618005167     Locks Heath                                                2018-01-19 17:05:33
-   Multitool                       582701385     Radar Device                                               2018-01-19 17:05:33
-   Multitool                       470570802     San Francisco - Tide Device                                2018-01-19 17:05:33
-   Multitool                       587990389     Televænget Weather (Copenhagen)                            2018-01-19 17:05:33
+=================================== Device Last Successful Comm ====================================
+ID            Name                                                       Last Comm Success
+====================================================================================================
+1149686816    Grant Park - Weather                                       2018-01-19 17:06:43
+1710896037    Announcements Device - Affirmations                        2018-01-19 17:06:42
+24058256      Announcements Device - Salutations                         2018-01-19 17:06:42
+1990702686    Announcements Device - Weather                             2018-01-19 17:06:42
+1091023953    new device 1                                               2018-01-19 17:06:42
+1103484845    Image Downloader                                           2018-01-19 17:05:33
+618005167     Locks Heath                                                2018-01-19 17:05:33
+582701385     Radar Device                                               2018-01-19 17:05:33
+470570802     San Francisco - Tide Device                                2018-01-19 17:05:33
+587990389     Televænget Weather (Copenhagen)                            2018-01-19 17:05:33
 ```
 - *Device Ping...*  
   Selecting the _**Device Ping**_ menu item will cause a dialog box to
@@ -162,12 +162,12 @@ log. The result is printed in its original order and also as a sorted
 list (to make it easier to find path elements.)
 
 ```
-   Multitool                       ====================================================== Current System Path =======================================================
-   Multitool                       /Library/Application Support/Perceptive Automation/Indigo 7/Plugins/Multitool.indigoPlugin/Contents/Server Plugin
-   Multitool                       /Applications/PyCharm.app/Contents/debug-eggs/pycharm-debug.egg
-   Multitool                       /Library/Application Support/Perceptive Automation/Indigo 7/IndigoPluginHost.app/Contents/PlugIns
-   Multitool                       /Library/Python/2.7/site-packages/BeautifulSoup-3.2.1-py2.7.egg
-   Multitool                       /Library/Python/2.7/site-packages/simplejson-3.6.5-py2.7-macosx-10.9-intel.egg
+====================================================== Current System Path =======================================================
+/Library/Application Support/Perceptive Automation/Indigo 7/Plugins/Multitool.indigoPlugin/Contents/Server Plugin
+/Applications/PyCharm.app/Contents/debug-eggs/pycharm-debug.egg
+/Library/Application Support/Perceptive Automation/Indigo 7/IndigoPluginHost.app/Contents/PlugIns
+/Library/Python/2.7/site-packages/BeautifulSoup-3.2.1-py2.7.egg
+/Library/Python/2.7/site-packages/simplejson-3.6.5-py2.7-macosx-10.9-intel.egg
 (etc.)
 ```
 
@@ -187,8 +187,8 @@ be printed to the Indigo log. You may select as many methods as you like;
 when you are finished using the tool, select the Close button to exit.
 
 ```
-   Multitool                       self.validatePrefsConfigUi: ArgSpec(args=['self', 'valuesDict'], varargs=None, keywords=None, defaults=None)
-   Multitool                       Docstring: None
+self.validatePrefsConfigUi: ArgSpec(args=['self', 'valuesDict'], varargs=None, keywords=None, defaults=None)
+Docstring: None
 ```
 - *Object Dictionary...*
   Selecting the _**Object Dictionary**_ tool will cause a dialog box to 
@@ -200,8 +200,8 @@ selected object's Indigo properties dictionary will be printed to the
 Indigo event log.
 
 ```
-   Multitool                       ============================== WUnderstation Dict ==============================
-   Multitool                       
+============================== WUnderstation Dict ==============================
+
 address : 
 batteryLevel : None
 buttonGroupCount : 0
@@ -241,7 +241,7 @@ supportsAllLightsOnOff : False
 supportsAllOff : False
 supportsStatusRequest : False
 version : None
-   Multitool                       ================================================================================
+================================================================================
 ```
   
 - *Plugin Inventory*  
@@ -250,18 +250,18 @@ installed plugins to be written to the Indigo event log. The list
 contains all installed plugins, with enabled plugins listed first.
 
 ```
-   Multitool                       ======================================================= Installed Plugins ========================================================
-   Multitool                       ('com.fogbert.indigoplugin.multitool', 'Multitool')
-   Multitool                       ('com.perceptiveautomation.indigoplugin.airfoilpro', 'Airfoil Pro [Disabled]')
-   Multitool                       ('com.fogbert.indigoplugin.announcements', 'Announcements [Disabled]')
-   Multitool                       ('com.fogbert.indigoplugin.bikeShare', 'Bike Share [Disabled]')
-   Multitool                       ('com.perceptiveautomation.indigoplugin.easydaq-usb-relay-cards', 'EasyDAQ Relay Card [Disabled]')
-   Multitool                       ('com.fogbert.indigoplugin.GhostXML', 'GhostXML [Disabled]')
-   Multitool                       ('com.indigodomo.indigoserver', 'Global Property Manager [Disabled]')
-   Multitool                       ('com.fogbert.indigoplugin.groupedDevicePlugin', 'Grouped Device [Disabled]')
-   Multitool                       ('com.perceptiveautomation.indigoplugin.growl', 'Growl [Disabled]')
-   Multitool                       ('com.perceptiveautomation.indigoplugin.iCalAlarmProcessor', 'iCal Alarm Processor [Disabled]')
-   Multitool                       ('com.perceptiveautomation.indigoplugin.itunes', 'iTunes [Disabled]')
+======================================================= Installed Plugins ========================================================
+('com.fogbert.indigoplugin.multitool', 'Multitool')
+('com.perceptiveautomation.indigoplugin.airfoilpro', 'Airfoil Pro [Disabled]')
+('com.fogbert.indigoplugin.announcements', 'Announcements [Disabled]')
+('com.fogbert.indigoplugin.bikeShare', 'Bike Share [Disabled]')
+('com.perceptiveautomation.indigoplugin.easydaq-usb-relay-cards', 'EasyDAQ Relay Card [Disabled]')
+('com.fogbert.indigoplugin.GhostXML', 'GhostXML [Disabled]')
+('com.indigodomo.indigoserver', 'Global Property Manager [Disabled]')
+('com.fogbert.indigoplugin.groupedDevicePlugin', 'Grouped Device [Disabled]')
+('com.perceptiveautomation.indigoplugin.growl', 'Growl [Disabled]')
+('com.perceptiveautomation.indigoplugin.iCalAlarmProcessor', 'iCal Alarm Processor [Disabled]')
+('com.perceptiveautomation.indigoplugin.itunes', 'iTunes [Disabled]')
 ```
 - *Plugins Online*  
   Selecting the _**Plugins Online**_ menu item will cause a list of 
@@ -269,8 +269,8 @@ currently enabled plugins to be writen to the Indigo event log. The
 list contains useful process information.
 
 ```
-   Multitool                       =============================== Running Plugins ================================
-   Multitool                       
+=============================== Running Plugins ================================
+
   501   991   990   0 Tue07AM ??         3:01.27 /Library/Application Support/Perceptive Automation/Indigo 7/IndigoPluginHost.app/Contents/MacOS/IndigoPluginHost -p1176 -f.Action Collection.indigoPlugin
   501  8643   990   0  6:50AM ??         0:02.12 /Library/Application Support/Perceptive Automation/Indigo 7/IndigoPluginHost.app/Contents/MacOS/IndigoPluginHost -p1176 -fMultitool.indigoPlugin
 ```
@@ -311,5 +311,5 @@ be written to the Indigo events log. Note: not all devices will have
 values suited for substitutions.
 
 ```
-   Multitool                       Indigo Device Substitution: %%d:679433874:windStringMetric%%
+Indigo Device Substitution: %%d:679433874:windStringMetric%%
 ```
