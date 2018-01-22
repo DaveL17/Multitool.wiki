@@ -21,7 +21,7 @@ option will only appear when debugging menus are activated from the Indigo
 "Manage Plugins" menu*.
 ---
 - *Configure...*  
-Select this option to open the [plugin configuration dialog](https://github.com/DaveL17/matplotlib/wiki/configuration).
+Select this option to open the [plugin configuration dialog](https://github.com/DaveL17/Multitool/wiki/configuration).
 
 - *About Multitool (version)*  
 Select this option to open this wiki.
@@ -36,7 +36,7 @@ without an ellipsis will be executed immediately.
 information to be printed to the log. The information will look 
 something like this:
 
-```python
+```
    Multitool                       =================================================== Indigo Status Information ====================================================
    Multitool                       Server Version: 7.1.1
    Multitool                       API Version: 2.0
@@ -54,7 +54,7 @@ open which displays the Indigo color selector tool. Click on the tool to
 open the OS X color selector, select any color, and click Execute. The 
 plugin will print information about the selected color to the log:
 
-```python
+```
    Multitool                       Raw: 00 00 FF
    Multitool                       Hex: #0000FF
    Multitool                       RGB: (0, 0, 255)
@@ -78,7 +78,7 @@ box to open which displays a dropdown list containing all Indigo
 devices. Select a device and click Execute. A dictionary of the current 
 device dependencies will be written to the log.
 
-```python
+```
    Multitool                       ================== Weather - Home Weather Dependencies ===================
    Multitool                       Data : (dict)
      actionGroups : (list)
@@ -114,7 +114,7 @@ classes (such as Thermostat Devices, Z-Wave Devices, or Everything).
 Select the desired class and an inventory of the desired devices will 
 be written to the Indigo log. The inventory will look something like 
 this: 
-```python
+```
    Multitool                       ==================================== Inventory of 'indigo.plugins' Devices =====================================
    Multitool                       ID          Addr                  Name                                                       Last Changed       
    Multitool                       ================================================================================================================
@@ -134,7 +134,7 @@ inventory of Indigo devices to be displayed along with information
 about the last known server communication (most recent comm listed 
 first).
 
-```python
+```
    Multitool                       =================================== Device Last Successful Comm ====================================
    Multitool                       ID            Name                                                       Last Comm Success
    Multitool                       ====================================================================================================
@@ -161,7 +161,7 @@ server machines' environment path variable to be written to the event
 log. The result is printed in its original order and also as a sorted 
 list (to make it easier to find path elements.)
 
-```python
+```
    Multitool                       ====================================================== Current System Path =======================================================
    Multitool                       /Library/Application Support/Perceptive Automation/Indigo 7/Plugins/Multitool.indigoPlugin/Contents/Server Plugin
    Multitool                       /Applications/PyCharm.app/Contents/debug-eggs/pycharm-debug.egg
@@ -186,7 +186,7 @@ Selecting a method from the list will cause the method's signature to
 be printed to the Indigo log. You may select as many methods as you like; 
 when you are finished using the tool, select the Close button to exit.
 
-```python
+```
    Multitool                       self.validatePrefsConfigUi: ArgSpec(args=['self', 'valuesDict'], varargs=None, keywords=None, defaults=None)
    Multitool                       Docstring: None
 ```
@@ -199,7 +199,7 @@ object class and an object and then click the Execute button. The
 selected object's Indigo properties dictionary will be printed to the 
 Indigo event log.
 
-```python
+```
    Multitool                       ============================== WUnderstation Dict ==============================
    Multitool                       
 address : 
@@ -249,7 +249,7 @@ version : None
 installed plugins to be written to the Indigo event log. The list 
 contains all installed plugins, with enabled plugins listed first.
 
-```python
+```
    Multitool                       ======================================================= Installed Plugins ========================================================
    Multitool                       ('com.fogbert.indigoplugin.multitool', 'Multitool')
    Multitool                       ('com.perceptiveautomation.indigoplugin.airfoilpro', 'Airfoil Pro [Disabled]')
@@ -268,7 +268,7 @@ contains all installed plugins, with enabled plugins listed first.
 currently enabled plugins to be writen to the Indigo event log. The 
 list contains useful process information.
 
-```python
+```
    Multitool                       =============================== Running Plugins ================================
    Multitool                       
   501   991   990   0 Tue07AM ??         3:01.27 /Library/Application Support/Perceptive Automation/Indigo 7/IndigoPluginHost.app/Contents/MacOS/IndigoPluginHost -p1176 -f.Action Collection.indigoPlugin
@@ -310,6 +310,6 @@ Generate Substitution button. The resulting substitution string will
 be written to the Indigo events log. Note: not all devices will have 
 values suited for substitutions.
 
-```python
+```
    Multitool                       Indigo Device Substitution: %%d:679433874:windStringMetric%%
 ```
