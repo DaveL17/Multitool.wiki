@@ -7,5 +7,7 @@ array of tools to do such things as print server status information
 to the log, or "Object Dictionary" which prints information about the 
 selected object (action, device, etc.)
 
-The Multitool plugin may require access to the Internet depending on 
-the tool used; however, many functions of the plugin do not require it.
+When installed, the plugin does not use any Indigo system resources 
+unless called upon by the user.  The plugin may require access to the 
+Internet depending on the tool used; however, many functions of the 
+plugin do not require it.
