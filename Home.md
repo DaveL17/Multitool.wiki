@@ -1,4 +1,4 @@
-# Multitool Plugin
+![Multitool Logo](img/img_multitoolLogo.png)  
 An eclectic set of tools and reports for the Indigo Home Control Server.
 
 #### Usage
