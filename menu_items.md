@@ -319,6 +319,18 @@ Text entered here will be spoken on the server machine (Indigo's speech
 facility does not support speech for remote Indigo clients.) The tool 
 supports Indigo's variable substitution.
 
+- *Subscribe to Changes...*  
+Indigo supports the ability to subscribe to changes to capture 
+information when Indigo elements are changed. This tool  allows you 
+to write these changes to the log. In order to use the tool,  you 
+must check the "Enable Subscribe to Changes" checkbox and then you
+must enter a list of Indigo IDs for the devices and variables that you 
+wish to track. Multitool will then log all changes to the tracked items 
+to the Indigo Events log. It is recommended that you uncheck the 
+"Enable Subscribe to Changes" checkbox when you are not actively 
+using the tool. The list of IDs will be retained even if you have 
+disabled the tool.  
+
 - *Substitution Generator...*  
 Selecting the _**Substitution Generator**_ will cause a dialog box to 
 open which contains two dropdown lists: 1) a list of available Indigo 
