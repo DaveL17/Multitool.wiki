@@ -328,7 +328,8 @@ must enter a list of Indigo IDs for the devices and variables that you
 wish to track. Multitool will then log all changes to the tracked items 
 to the Indigo Events log. It is recommended that you uncheck the 
 "Enable Subscribe to Changes" checkbox when you are not actively 
-using the tool. The list of IDs will be retained even if you have 
+using the tool to reduce the amount of traffic between the server and
+the plugin. The list of IDs will be retained even if you have 
 disabled the tool.  
 
 - *Substitution Generator...*  

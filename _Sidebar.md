@@ -9,6 +9,7 @@
 forum  
 [installation](https://github.com/DaveL17/Multitool/wiki/installation)  
 [menu items](https://github.com/DaveL17/Multitool/wiki/menu_items)  
+[privacy](https://github.com/DaveL17/Multitool/wiki/privacy)  
 [requirements](https://github.com/DaveL17/Multitool/wiki/requirements)  
 [scripting](https://github.com/DaveL17/Multitool/wiki/scripting)  
 [testimonials](https://github.com/DaveL17/Multitool/wiki/testimonials)  
