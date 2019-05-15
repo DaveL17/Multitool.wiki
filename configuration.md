@@ -1,4 +1,4 @@
-![Plugin Menu Items](img/img_pluginConfigDialog.png)
+![Plugin Menu Items](img/img_plugin_config_dialog.png)
 
 - *Update Notifications*  
 The plugin update notification settings tell the plugin to alert you when a new version of the plugin 
@@ -15,7 +15,7 @@ when reporting bugs. There are five levels of debug
 logging messages:  
   - **Debugging Messages** - step by step plugin logging.
   - **Informational Messages** - Useful information about plugin health.
-  - **Warning Messages** - Typcially temporary conditions.
+  - **Warning Messages** - Typically temporary conditions.
   - **Error Messages** - Conditions you might want to address.
   - **Critical Errors Only** - errors that should probably be reported.
 
