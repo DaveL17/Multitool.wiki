@@ -45,7 +45,7 @@
   Result:  `2019-05-26 03:57:24.974913`
 
 #### Example 2:  
-  [Add and Subtract]  
+  [Add]  
   Days = `1`  
   Hours = `-1`  
   Minutes = `0`  
