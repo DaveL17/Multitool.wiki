@@ -1,6 +1,10 @@
 The bundle identifier for the Matplotlib plugin is:  
 `com.fogbert.indigoplugin.multitool`
 
+---
+[Modify Numeric Variable](#modify-numeric-variable)  
+[Modify Time Variable](#modify-time-variable)  
+
 ### Modify Numeric Variable
   You can invoke the Indigo Action item <kbd>Modify Numeric 
   Variable</kbd> through a simple Python script:
