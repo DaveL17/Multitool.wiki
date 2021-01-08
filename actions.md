@@ -1,7 +1,7 @@
-- *Modify Numeric Variable*  
+### Modify Numeric Variable  
   The Modify Numeric Variable action item is used to change the value of an Indigo 
-variable based on a mathematical formula.  The variable value must be a real number 
-and the formula must use one or more of the following arithmetic operations:
+  variable based on a mathematical formula.  The variable value must be a real number 
+  and the formula must use one or more of the following arithmetic operations:
   - Addition (+) 
   - Subtraction (-) 
   - Multiplication (*) 
@@ -20,38 +20,38 @@ and the formula must use one or more of the following arithmetic operations:
   
   The Modify Numeric Variable action item was added with v1.0.26 of the plugin.
   
-- *Modify Time Variable*  
-  The Modify Time Variable action item is used to change the value of Indigo
-variables that have a POSIX timestamp format.  In other words, the plugin is 
-expecting the value of the variable to match this format:  
-`2019-11-20 13:14:15.123456`  
-Any other time or date format will not be accepted.
+### Modify Time Variable  
+  The "Modify Time Variable" action item is used to change the value of Indigo
+  variables that have a POSIX timestamp format.  In other words, the plugin is 
+  expecting the value of the variable to match this format:  
+  `2019-11-20 13:14:15.123456`  
+  Any other time or date format will not be accepted.
 
   You can indicate whether you would like the modifiers to be added to or 
-subtracted from the variable value.  The default modifier is addition.
+  subtracted from the variable value.  The default modifier is addition.
 
   You can indicate the days, hours, minutes, and seconds that you want to use to
-modify the initial variable value.  For example, selecting an 'Add' modifier and 
-entering an hours value of `1`, will increase the variable value by 1 hour.
+  modify the initial variable value.  For example, selecting an 'Add' modifier and 
+  entering an hours value of `1`, will increase the variable value by 1 hour.
 
-  *Example 1:*  
+#### Example 1:  
   [Add]  
   Days = `0`  
   Hours = `1`  
   Minutes = `0`  
   Seconds = `0`  
 
-  Initial Value:  `2019-05-26 02:57:24.974913`
+  Initial Value:  `2019-05-26 02:57:24.974913`  
   Result:  `2019-05-26 03:57:24.974913`
 
-  *Example 2:*  
-  [Add]  
+#### Example 2:  
+  [Add and Subtract]  
   Days = `1`  
   Hours = `-1`  
   Minutes = `0`  
   Seconds = `0`  
 
-  Initial Value:  `2019-05-26 02:57:24.974913`
+  Initial Value:  `2019-05-26 02:57:24.974913`  
   Result:  `2019-05-27 01:57:24.974913`
 
-  The Modify Time Variable action item was added with v1.0.26 of the plugin.
+  The "Modify Time Variable" action item was added with v1.0.26 of the plugin.

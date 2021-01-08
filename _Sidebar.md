@@ -3,10 +3,10 @@
 [bug reports](https://github.com/DaveL17/Multitool/wiki/features_and_bugs)  
 [configuration](https://github.com/DaveL17/Multitool/wiki/configuration)  
 [devices](https://github.com/DaveL17/Multitool/wiki/devices)  
-[download](https://github.com/DaveL17/Multitool/releases)  
+[download](https://www.indigodomo.com/pluginstore/145/)  
 [faqs](https://github.com/DaveL17/Multitool/wiki/frequently_asked_questions)  
 [feature requests](https://github.com/DaveL17/Multitool/wiki/features_and_bugs)  
-forum  
+[forum](https://forums.indigodomo.com/viewforum.php?f=267)  
 [installation](https://github.com/DaveL17/Multitool/wiki/installation)  
 [menu items](https://github.com/DaveL17/Multitool/wiki/menu_items)  
 [privacy](https://github.com/DaveL17/Multitool/wiki/privacy)  
