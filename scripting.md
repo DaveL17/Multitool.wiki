@@ -30,6 +30,8 @@ plugin.executeAction("modify_numeric_variable", 0, {'list_of_variables': 1249311
   [actions](https://github.com/DaveL17/Multitool/wiki/actions) 
   page for more information.
   
+---
+
 ### Modify Time Variable
   You can invoke the Indigo Action item <kbd>Modify Time 
   Variable</kbd> through a simple Python script:
