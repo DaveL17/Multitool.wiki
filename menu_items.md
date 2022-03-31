@@ -323,10 +323,10 @@
   supports Indigo's variable substitution.
 
 #### Subscribe to Changes...  
-  Indigo supports the ability to subscribe to changes to capture 
+  Indigo supports the ability to "Subscribe to Changes" to capture 
   information when Indigo elements are changed. This tool  allows you 
   to write these changes to the log. In order to use the tool,  you 
-  must check the "Enable Subscribe to Changes" checkbox and then you
+  must check the "Enable Subscribe to Changes" checkbox, and then you
   must enter a list of Indigo IDs for the devices and variables that you 
   wish to track. Multitool will then log all changes to the tracked items 
   to the Indigo Events log. It is recommended that you uncheck the 

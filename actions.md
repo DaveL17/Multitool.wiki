@@ -1,5 +1,5 @@
 ### Modify Numeric Variable  
-  The Modify Numeric Variable action item is used to change the value of an Indigo 
+  The "Modify Numeric Variable" action item is used to change the value of an Indigo 
   variable based on a mathematical formula.  The variable value must be a real number 
   and the formula must use one or more of the following arithmetic operations:
   - Addition (+) 
@@ -18,7 +18,7 @@
   Formula = `**2`   
   Result = `256`
   
-  The Modify Numeric Variable action item was added with v1.0.26 of the plugin.
+  The "Modify Numeric Variable" action item was added with v1.0.26 of the plugin.
   
 ### Modify Time Variable  
   The "Modify Time Variable" action item is used to change the value of Indigo

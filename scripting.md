@@ -9,8 +9,9 @@ The bundle identifier for the Matplotlib plugin is:
   You can invoke the Indigo Action item <kbd>Modify Numeric 
   Variable</kbd> through a simple Python script:
 
+[//]: # ()
 ```python
-plugin=indigo.server.getPlugin("com.fogbert.indigoplugin.multitool")
+plugin=indigo.server.getPlugin("com.fogbert.indigoplugin.multitool")  # noqa
 plugin.executeAction("modify_numeric_variable", 0, {'list_of_variables': 1249311912, 'modifier': '* 2 + 1'})
 ```
   where
@@ -30,7 +31,7 @@ plugin.executeAction("modify_numeric_variable", 0, {'list_of_variables': 1249311
   If you receive a `ValueError`, it is likely due to an invalid 
   device ID (must be zero). If you receive a `InvalidParameter` error or an 
   `ArgumentError` error, it is likely because you did not include 
-  a valid props dictionary. See the 
+  a valid `props` dictionary. See the 
   [actions](https://github.com/DaveL17/Multitool/wiki/actions) 
   page for more information.
   
@@ -41,7 +42,7 @@ plugin.executeAction("modify_numeric_variable", 0, {'list_of_variables': 1249311
   Variable</kbd> through a simple Python script:
 
 ```python
-plugin=indigo.server.getPlugin("com.fogbert.indigoplugin.multitool")
+plugin=indigo.server.getPlugin("com.fogbert.indigoplugin.multitool")  # noqa
 plugin.executeAction("modify_time_variable", 0, {'list_of_variables': 389753528, 'modifier': 'add', 'days': 0, 'hours': 1, 'minutes': 0, 'seconds': 0})
 ```
   where
@@ -61,6 +62,6 @@ plugin.executeAction("modify_time_variable", 0, {'list_of_variables': 389753528,
   If you receive a `ValueError`, it is likely due to an invalid 
   device ID (must be zero). If you receive a `InvalidParameter` error or an 
   `ArgumentError` error, it is likely because you did not include 
-  a valid props dictionary.  See the 
+  a valid `props` dictionary.  See the 
   [actions](https://github.com/DaveL17/Multitool/wiki/actions) 
   page for more information.
