@@ -1,5 +1,7 @@
-To install this plugin, you must have direct control of
-your Indigo Server locally or through a VPN or screen
-share.  Simply double-click on the Multitool.indigoPlugin
-file and the plugin will be automatically installed (if
-the Indigo Server is running).
+Installing the Multitool Plugin is easy -- it installs like any 
+other Indigo plugin. After you have downloaded the plugin to
+the Indigo server machine, double-click on the file and let 
+Indigo do the rest.
+
+There are no special dependencies or third-party python modules
+that need to be installed with the Multitool plugin.

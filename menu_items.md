@@ -24,6 +24,14 @@
 #### Configure...  
   Select this option to open the [plugin configuration dialog](https://github.com/DaveL17/Multitool/wiki/configuration).
 
+#### Show in Plugin Store...
+  Select this option to navigate to the Indigo Plugin Store page
+  for the Multitool plugin.
+
+#### Copy Plugin ID
+  Select this option to obtain a copy of the Indigo Plugin ID
+  which is `com.fogbert.indigoplugin.Multitool`
+
 #### About Multitool (version)  
   Select this option to open this wiki.
 
@@ -41,8 +49,8 @@
 
     ```
     =================================================== Indigo Status Information ====================================================
-    Server Version: 7.1.1
-    API Version: 2.0
+    Server Version: 2022.1.0
+    API Version: 3.0
     Server IP Address: localhost
     Install Path: /Library/Application Support/Perceptive Automation/Indigo 7
     Database: /Library/Application Support/Perceptive Automation/Indigo 7/Databases/development environment.indiDb/development environment
@@ -194,7 +202,18 @@
   messages will be written to a new file within the Indigo logs folder 
   called `error_inventory.txt`.
 
-#### Method Signature...  
+#### Indigo Inventory
+  Selecting the _**Indigo Inventory**_ menu item will cause a complete
+  list of all Indigo objects (Devices, Schedules, Actions, etc.) to be printed 
+  to the Indigo Events Log.
+
+#### Man Page...
+  Selecting the _**Man Page...**_ menu itme will cause a dialog box to
+  appear where you can enter terminal commands; clicking on the <kbd>Execute</kbd> 
+  button will cause the corresponding man page to appear. Use cautiously as 
+  there is no filtering for invalid commands.
+
+#### Methods-Indigo Base... and Methods - Plugin Base...  
   Selecting the _**Method Signature**_ menu item will cause a dialog box 
   to open which displays a dropdown list of all available Indigo methods. 
   Selecting a method from the list will cause the method's signature to 
