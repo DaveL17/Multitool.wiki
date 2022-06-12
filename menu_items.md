@@ -40,7 +40,6 @@
   Selecting the _**About Indigo**_ menu item will cause Indigo status information to be printed to the log. The 
   information will look something like this:
 
-    ```
     =================================================== Indigo Status Information ====================================================
     Server Version: 2022.1.0
     API Version: 3.0
@@ -50,18 +49,15 @@
     Port Number: 1176
     Latitude and Longitude: 12.3456789/-23.4567890
     Connection Good.
-    ```
 
 #### Color Picker...  
   Selecting the _**Color Picker**_ menu item will cause a dialog box to open which displays the Indigo color selector 
   tool. Click on the tool to open the OS X color selector, select any color, and click Execute. The  plugin will print 
   information about the selected color to the log:
 
-    ```
     Raw: 00 00 FF
     Hex: #0000FF
     RGB: (0, 0, 255)
-    ```
 
   Note: the color selector will open on the server machine and not on a remote client. Also, selecting Execute will 
   cause the plugin dialog box to close but the OS X color selector window will remain open and will need to be closed 
@@ -77,7 +73,6 @@
   containing all Indigo devices. Select a device and click Execute. A dictionary of the current device dependencies 
   will be written to the log.
 
-    ```
     ================== Weather - Home Weather Dependencies ===================
     Data : (dict)
          actionGroups : (list)
@@ -104,7 +99,6 @@
                    ID : 1920848198 (integer)
                    Name : test trigger (string)
          variables : (list)
-    ```
  
 #### Device Inventory...  
   Selecting the _**Device Inventory**_ menu item will cause a dialog box to open which displays a dropdown list 
@@ -112,7 +106,6 @@
   class and an inventory of the desired devices will be written to the Indigo log. The inventory will look something 
   like this: 
 
-    ```
     ==================================== Inventory of 'indigo.plugins' Devices =====================================
     ID          Addr                  Name                                                       Last Changed       
     ================================================================================================================
@@ -125,13 +118,11 @@
     1710896037  []                    Announcements Device - Affirmations                        2018-01-19 17:06:42
     24058256    []                    Announcements Device - Salutations                         2018-01-19 17:06:42
     1990702686  []                    Announcements Device - Weather                             2018-01-19 17:06:42
-    ```
 
 #### Device Last Comm  
   Selecting the _**Device Last Comm**_ menu item will cause a complete inventory of Indigo devices to be displayed 
   along with information about the last known server communication (most recent comm listed first).
 
-    ```
     =================================== Device Last Successful Comm ====================================
     ID            Name                                                       Last Comm Success
     ====================================================================================================
@@ -145,28 +136,23 @@
     582701385     Radar Device                                               2018-01-19 17:05:33
     470570802     San Francisco - Tide Device                                2018-01-19 17:05:33
     587990389     Televænget Weather (Copenhagen)                            2018-01-19 17:05:33
-    ```
 
 #### Device Ping...  
   Selecting the _**Device Ping**_ menu item will cause a dialog box to open which displays a dropdown list containing 
   Indigo devices. Select the device that you would like to ping and select execute. Note: not all Indigo devices 
   support the ping function.
 
-    ```
     ==================== Pinging device: Workshop - Fibaro RGBW ====================
     sent "Workshop - Fibaro RGBW" ping request
     Elem : (dict)
          Success : true (bool)
-         TimeDelta : 20 (integer)
-    
-    ```
+         TimeDelta : 20 (integer) 
 
 #### Environment Path  
   Selecting the _**Environment Path**_ menu item will cause the Indigo server machines' environment path variable to be 
   written to the event log. The result is printed in its original order and also as a sorted list (to make it easier to 
   find path elements.)
 
-    ```
     ====================================================== Current System Path =======================================================
     /Library/Application Support/Perceptive Automation/Indigo 7/Plugins/Multitool.indigoPlugin/Contents/Server Plugin
     /Applications/PyCharm.app/Contents/debug-eggs/pycharm-debug.egg
@@ -174,7 +160,6 @@
     /Library/Python/2.7/site-packages/BeautifulSoup-3.2.1-py2.7.egg
     /Library/Python/2.7/site-packages/simplejson-3.6.5-py2.7-macosx-10.9-intel.egg
     (etc.)
-    ```
 
 #### Error Inventory...  
   Selecting the _**Error Inventory**_ menu item will cause a dialog box to open which provide instructions for using 
@@ -197,10 +182,8 @@
   Indigo log. You may select as many methods as you like; when you are finished using the tool, select the Close button 
   to exit.
 
-    ```
     self.validatePrefsConfigUi: ArgSpec(args=['self', 'valuesDict'], varargs=None, keywords=None, defaults=None)
     Docstring: None
-    ```
 
 #### Object Dictionary...  
   Selecting the _**Object Dictionary**_ tool will cause a dialog box to open which contains two dropdown lists: 1) a 
@@ -208,7 +191,6 @@
   available objects within that class. Select an object class and an object and then click the Execute button. The 
   selected object's Indigo properties dictionary will be printed to the Indigo event log.
 
-    ```
     ============================== WUnderstation Dict ==============================
     
     address : 
@@ -251,13 +233,11 @@
     supportsStatusRequest : False
     version : None
     ================================================================================
-    ```
   
 #### Plugin Inventory  
   Selecting the _**Plugin Inventory**_ menu item will cause a list of installed plugins to be written to the Indigo 
   event log. The list contains all installed plugins, with enabled plugins listed first.
 
-    ```
     ======================================================= Installed Plugins ========================================================
     ('com.fogbert.indigoplugin.multitool', 'Multitool')
     ('com.perceptiveautomation.indigoplugin.airfoilpro', 'Airfoil Pro [Disabled]')
@@ -270,18 +250,14 @@
     ('com.perceptiveautomation.indigoplugin.growl', 'Growl [Disabled]')
     ('com.perceptiveautomation.indigoplugin.iCalAlarmProcessor', 'iCal Alarm Processor [Disabled]')
     ('com.perceptiveautomation.indigoplugin.itunes', 'iTunes [Disabled]')
-    ```
 
 #### Plugins Online  
   Selecting the _**Plugins Online**_ menu item will cause a list of currently enabled plugins to be writen to the 
   Indigo event log. The list contains useful process information.
 
-    ```
     =============================== Running Plugins ================================
-    
-      501   991   990   0 Tue07AM ??         3:01.27 /Library/Application Support/Perceptive Automation/Indigo 7/IndigoPluginHost.app/Contents/MacOS/IndigoPluginHost -p1176 -f.Action Collection.indigoPlugin
-      501  8643   990   0  6:50AM ??         0:02.12 /Library/Application Support/Perceptive Automation/Indigo 7/IndigoPluginHost.app/Contents/MacOS/IndigoPluginHost -p1176 -fMultitool.indigoPlugin
-    ```
+    501   991   990   0 Tue07AM ??         3:01.27 /Library/Application Support/Perceptive Automation/Indigo 7/IndigoPluginHost.app/Contents/MacOS/IndigoPluginHost -p1176 -f.Action Collection.indigoPlugin
+    501  8643   990   0  6:50AM ??         0:02.12 /Library/Application Support/Perceptive Automation/Indigo 7/IndigoPluginHost.app/Contents/MacOS/IndigoPluginHost -p1176 -fMultitool.indigoPlugin
 
 #### Remove Delayed Actions...  
   Selecting the _**Remove Delayed Actions**_ menu item will cause a dialog box to open which allows the user to elect 
@@ -298,10 +274,8 @@
   Selecting the _**Serial Ports**_ menu item will cause a list of available serial ports to be written to the Indigo 
   events log.
 
-    ```
     ============================= Current Serial Ports =============================
     {u'/beeper/cu.Bluetooth-Incoming-Port': u'Bluetooth-Incoming-Port'}
-    ```
     
 #### Speak String...  
   Selecting the _**Speak String**_ menu item will cause a dialog box to open which contains a text field for use in 
@@ -323,9 +297,7 @@
   Generate Substitution button. The resulting substitution string will be written to the Indigo events log. Note: not 
   all devices will have values suited for substitutions.
 
-    ```
     Indigo Device Substitution: %%d:679433874:windStringMetric%%
-    ```
 
 ---
 
@@ -333,7 +305,7 @@
   Selecting the _**Display Plugin Information**_ menu item will print select plugin environment information to the 
   Indigo Events Log. This information is helpful when reporting bugs.
   
-     '''
+     
      Multitool                     =================================================== Plugin Environment Information ====================================================
                                    Plugin name:                    Multitool
                                    Plugin version:                 2022.1.4
@@ -344,4 +316,4 @@
                                    Mac OS Version:                 12.4
                                    Process ID:                     24439
                                    =======================================================================================================================================
-     '''
+     
