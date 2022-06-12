@@ -18,6 +18,19 @@
   Formula = `**2`   
   Result = `256`
   
+  The `Formula` field also supports Indigo substitutions.  Therefore, constructions like the following are also 
+  possible:
+
+  *Example 3:*  
+  Value = `1`  
+  Formula = `+ %%v:12345678%%` (where the value of the referenced variable is `5`).   
+  Result = `6`
+
+  *Example 4:*  
+  Value = `1`  
+  Formula = `+ %%d:12345678%%:slider_value%%` (where the value of the referenced device state is `75`).   
+  Result = `76`
+
   The "Modify Numeric Variable" action item was added with v1.0.26 of the plugin.
   
 ### Modify Time Variable  

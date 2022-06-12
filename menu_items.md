@@ -151,7 +151,7 @@
     =================================== Device Last Successful Comm ====================================
     ID            Name                                                       Last Comm Success
     ====================================================================================================
-    1149686816    Grant Park - Weather                                       2018-01-19 17:06:43
+    1149686816    Estes Park - Weather                                       2018-01-19 17:06:43
     1710896037    Announcements Device - Affirmations                        2018-01-19 17:06:42
     24058256      Announcements Device - Salutations                         2018-01-19 17:06:42
     1990702686    Announcements Device - Weather                             2018-01-19 17:06:42
@@ -367,3 +367,23 @@
     ```
     Indigo Device Substitution: %%d:679433874:windStringMetric%%
     ```
+
+---
+
+#### Display Plugin Information
+  Selecting the _**Display Plugin Information**_ menu item will print select
+  plugin environment information to the Indigo Events Log.  This information
+  is helpful when reporting bugs.
+  
+     '''
+     Multitool                     =================================================== Plugin Environment Information ====================================================
+                                   Plugin name:                    Multitool
+                                   Plugin version:                 2022.1.4
+                                   Plugin ID:                      com.fogbert.indigoplugin.multitool
+                                   Indigo version:                 2022.1.1
+                                   Architecture:                   x86_64
+                                   Python version:                 3.10.2 (v3.10.2:a58ebcc701, Jan 13 2022, 14:50:16) [Clang 13.0.0 (clang-1300.0.29.30)]
+                                   Mac OS Version:                 12.4
+                                   Process ID:                     24439
+                                   =======================================================================================================================================
+     '''
