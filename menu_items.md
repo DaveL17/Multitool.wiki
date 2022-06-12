@@ -331,7 +331,7 @@
 
     ```
     ============================= Current Serial Ports =============================
-    {u'/dev/cu.Bluetooth-Incoming-Port': u'Bluetooth-Incoming-Port'}
+    {u'/beeper/cu.Bluetooth-Incoming-Port': u'Bluetooth-Incoming-Port'}
     ```
     
 #### Speak String...  
