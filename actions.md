@@ -8,12 +8,12 @@
   - Division (/)
   - Exponents (**) 
   
-  *Example 1:*  
+  #### Example 1:  
   Value = `13`  
   Formula = `* 2 + 1`   
   Result = `27`
   
-  *Example 2:*  
+  #### Example 2:
   Value = `16`  
   Formula = `**2`   
   Result = `256`
@@ -21,12 +21,12 @@
   The `Formula` field also supports Indigo substitutions.  Therefore, constructions like the following are also 
   possible:
 
-  *Example 3:*  
+  #### Example 3:  
   Value = `1`  
   Formula = `+ %%v:12345678%%` (where the value of the referenced variable is `5`).   
   Result = `6`
 
-  *Example 4:*  
+  #### Example 4:  
   Value = `1`  
   Formula = `+ %%d:12345678%%:slider_value%%` (where the value of the referenced device state is `75`).   
   Result = `76`
