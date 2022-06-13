@@ -130,12 +130,15 @@
     1710896037    Announcements Device - Affirmations                        2018-01-19 17:06:42
     24058256      Announcements Device - Salutations                         2018-01-19 17:06:42
     1990702686    Announcements Device - Weather                             2018-01-19 17:06:42
-    1091023953    new device 1                                               2018-01-19 17:06:42
     1103484845    Image Downloader                                           2018-01-19 17:05:33
     618005167     Locks Heath                                                2018-01-19 17:05:33
     582701385     Radar Device                                               2018-01-19 17:05:33
     470570802     San Francisco - Tide Device                                2018-01-19 17:05:33
     587990389     Televænget Weather (Copenhagen)                            2018-01-19 17:05:33
+
+  Plugin version `2022.1.5` adds a configuration dialog with a filter setting that allows the report to be limited to selected 
+  device classes (for example, only Dimmer devices). See the tool settings configuration dialog for the full list of 
+  device filters available.
 
 #### Device Ping...  
   Selecting the _**Device Ping**_ menu item will cause a dialog box to open which displays a dropdown list containing 
@@ -187,9 +190,9 @@
 
 #### Object Dictionary...  
   Selecting the _**Object Dictionary**_ tool will cause a dialog box to open which contains two dropdown lists: 1) a 
-  list of object classes (Actions, Control Pages, Devices, Schedule, Trigger, Variable), and 2) a dropdown list of the 
-  available objects within that class. Select an object class and an object and then click the Execute button. The 
-  selected object's Indigo properties dictionary will be printed to the Indigo event log.
+  list of object classes (Actions, Control Pages, Devices, Schedules, Triggers, Variables), and 2) a dropdown list of the 
+  available objects within that class. Select an object class and an object and then click the <KBD>Print Dict</KBD> 
+  button. The selected object's Indigo properties dictionary will be printed to the Indigo event log.
 
     ============================== WUnderstation Dict ==============================
     
@@ -233,7 +236,20 @@
     supportsStatusRequest : False
     version : None
     ================================================================================
-  
+
+#### Object Directory...  
+  Selecting the _**Object Directory**_ tool will cause a dialog box to open which contains two dropdown lists: 1) a 
+  list of object classes (Actions, Control Pages, Devices, Schedules, Triggers, Variables), and 2) a dropdown list of the 
+  available objects within that class. Select an object class and an object and then click the Execute button. The 
+  selected object's Indigo properties dictionary will be printed to the Indigo event log.
+
+     Multitool                       =================================Trigger Timer==================================
+     Multitool                       
+     ['__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattribute__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', 'configured', 'description', 'enabled', 'folderId', 'globalProps', 'id', 'name', 'pluginProps', 'refreshFromServer', 'remoteDisplay', 'replaceOnServer', 'replacePluginPropsOnServer', 'replaceSharedPropsOnServer', 'sharedProps', 'suppressLogging', 'upload', 'variableChangeType', 'variableId', 'variableValue']
+     Multitool                       ================================================================================
+
+  The Object Directory tool was added with plugin `v2022.1.5`.
+
 #### Plugin Inventory  
   Selecting the _**Plugin Inventory**_ menu item will cause a list of installed plugins to be written to the Indigo 
   event log. The list contains all installed plugins, with enabled plugins listed first.
