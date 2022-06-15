@@ -188,11 +188,14 @@
     self.validatePrefsConfigUi: ArgSpec(args=['self', 'valuesDict'], varargs=None, keywords=None, defaults=None)
     Docstring: None
 
-#### Object Dictionary...  
-  Selecting the _**Object Dictionary**_ tool will cause a dialog box to open which contains two dropdown lists: 1) a 
-  list of object classes (Actions, Control Pages, Devices, Schedules, Triggers, Variables), and 2) a dropdown list of the 
-  available objects within that class. Select an object class and an object and then click the <KBD>Print Dict</KBD> 
-  button. The selected object's Indigo properties dictionary will be printed to the Indigo event log.
+#### Object Inspection...  
+  Selecting the _**Object Inspection**_ tool will cause a dialog box to open which contains two dropdown lists: 
+  1) a dropdown list of object classes (Actions, Control Pages, Devices, Schedules, Triggers, Variables), and 
+  2) a dropdown list of the available objects within that class. Select an object class and an object.
+
+##### Object Dictionary
+  Clicking the <KBD>Print Dict</KBD> button will cause the selected object's Indigo properties dictionary to be 
+  printed to the Indigo event log.
 
     ============================== WUnderstation Dict ==============================
     
@@ -237,11 +240,9 @@
     version : None
     ================================================================================
 
-#### Object Directory...  
-  Selecting the _**Object Directory**_ tool will cause a dialog box to open which contains two dropdown lists: 1) a 
-  list of object classes (Actions, Control Pages, Devices, Schedules, Triggers, Variables), and 2) a dropdown list of the 
-  available objects within that class. Select an object class and an object and then click the Execute button. The 
-  selected object's Indigo properties dictionary will be printed to the Indigo event log.
+##### Object Dir...  
+  Clicking the <KBD>Print Dir</KBD> button will cause the selected object's Python Directory to be 
+  printed to the Indigo event log.
 
      Multitool                       =================================Trigger Timer==================================
      Multitool                       
