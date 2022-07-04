@@ -50,6 +50,30 @@
     Latitude and Longitude: 12.3456789/-23.4567890
     Connection Good.
 
+#### Battery Level Report
+  Selecting the _**Battery Level Report**_ menu item will cause a simple report to be written to the Indigo Events Log 
+  which will show the current battery level state for battery-powered Z-Wave devices.  If no  battery-powered devices 
+  are found, the plugin will note that. The output:
+
+    ======================================= Battery Level Report =======================================
+    Basement - Flood (Water)   |--------------------------------------------------| 100%
+    Basement - Smoke           |----------------------------------------------| 92%
+    Foyer - Smoke (Main Floor) |----------------------------------------------| 93%
+    Foyer - Smoke (Upstairs)   |----------------------------------------------| 92%
+    Garage - Motion            |--------------------------------------------------| 100%
+    Garage - Side Door         |--------------------------------------------------| 100%
+    Guest Bedroom - Motion     |--------------------------------------------------| 100%
+    Main Attic - Motion        |--------------------------------------------------| 100%
+    Master Bathroom - Motion   |------------------------------| 61%
+    Master Bedroom - Motion    |--------------------------------------------------| 100%
+    Master Closet - Motion     |--------------------------------------------------| 100%
+    Office - Motion Sensor     |-------------------------| 51%
+    Outdoor - Luminance        |--------------------------------------------------| 100%
+    Parlor - Motion            |--------------------------------------------------| 100%
+
+  *Note that Insteon devices have been purposefully left off this list due to their inability to report battery level 
+  accurately.*
+
 #### Color Picker...  
   Selecting the _**Color Picker**_ menu item will cause a dialog box to open which displays the Indigo color selector 
   tool. Click on the tool to open the OS X color selector, select any color, and click Execute. The  plugin will print 
@@ -244,10 +268,10 @@
   Clicking the <KBD>Print Dir</KBD> button will cause the selected object's Python Directory to be 
   printed to the Indigo event log.
 
-     Multitool                       =================================Trigger Timer==================================
-     Multitool                       
+  =================================Trigger Timer==================================
+  
      ['__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattribute__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', 'configured', 'description', 'enabled', 'folderId', 'globalProps', 'id', 'name', 'pluginProps', 'refreshFromServer', 'remoteDisplay', 'replaceOnServer', 'replacePluginPropsOnServer', 'replaceSharedPropsOnServer', 'sharedProps', 'suppressLogging', 'upload', 'variableChangeType', 'variableId', 'variableValue']
-     Multitool                       ================================================================================
+  ================================================================================
 
   The Object Directory tool was added with plugin `v2022.1.5`.
 
