@@ -369,7 +369,7 @@
   all Indigo devices. Select a device and click Execute. Indigo will send a beep request to the selected device.  Note: 
   not all devices will support the beep request.
 
-#### Device Dependencies...  \[Deprecated in v2022.1.8 - see the [#Object Inspection...](#object_inspection...)\]
+#### Device Dependencies...  \[Deprecated in v2022.1.8 - see the [#Object Inspection...](#Object-Inspection-1)\]
   Selecting the _**Device Dependencies**_ menu item will cause a dialog box to open which displays a dropdown list 
   containing all Indigo devices. Select a device and click Execute. A dictionary of the current device dependencies 
   will be written to the log.
