@@ -10,5 +10,6 @@
   - **Error Messages** - Conditions you might want to address.
   - **Critical Errors Only** - errors that should probably be reported.
 
-  ***Note!*** Always use caution when posting debug output to a public place as usernames, passwords, API keys and 
-  other sensitive information may be included.
+> [!CAUTION]
+> Always use caution when posting debug output to a public place as usernames, passwords, API keys and other sensitive 
+> information may be included.
