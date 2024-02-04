@@ -1,4 +1,28 @@
-### Modify Numeric Variable  
+### Test Action Return
+  The "Test Action Return" action is an action that can be used to test a call to a plugin action and test reply
+  values to that call (the "Test Action Return" action is hidden in Indigo's UI, so it won't appear in Action menus).
+  It is intended for testing code and is not useful in a day-to-day environment.
+
+  The action expects a `return_value` parameter which designates the type of return you want to receive: `None`, 
+  `int`, `float`, `str`, `tuple`, `dict`, or `list`.
+
+  A note about collections: by definition, any collections returned as a result of an `indigo.executeAction` call will
+  either be an `indigo.Dict` or `indigo.List`. As a result, a call for a `tuple` return value will return an 
+  `indigo.List` object.
+
+#### Call Using `indigo.executeAction`:
+  Calling the "Test Action Return" action from code is straightforward:
+
+  ```python
+  plugin_id = "com.fogbert.indigoplugin.multitool"
+  plugin = indigo.server.getPlugin(plugin_id)
+  reply = plugin.executeAction("test_action_return", props={'return_value': 'dict'})
+  indigo.server.log(f"{reply}")
+  ```
+  See the [Indigo documentation](https://www.indigodomo.com/docs/plugin_scripting_tutorial#scripting_indigo_plugins) 
+  for more information on using the `indigo.executeAction` command.
+
+### Modify Numeric Variable
   The "Modify Numeric Variable" action item is used to change the value of an Indigo   variable based on a mathematical 
   formula.  The variable value must be a real number and the formula must use one or more of the following arithmetic 
   operations:
