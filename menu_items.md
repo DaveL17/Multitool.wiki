@@ -202,6 +202,8 @@
   Selecting the _**Man Page...**_ menu itme will cause a dialog box to appear where you can enter terminal commands; 
   clicking on the <kbd>Execute</kbd> button will cause the corresponding man page to appear. Use cautiously as there is 
   no filtering for invalid commands.
+  > [!IMPORTANT]
+  > Security measures implemented in macOS Ventura made this tool inoperable. It was removed in `v2023.1.0` of the plugin.
 
 #### Methods-Indigo Base... and Methods - Plugin Base...  
   Selecting the _**Method Signature**_ menu item will cause a dialog box to open which displays a dropdown list of all 
@@ -211,6 +213,32 @@
 
     self.validatePrefsConfigUi: ArgSpec(args=['self', 'valuesDict'], varargs=None, keywords=None, defaults=None)
     Docstring: None
+
+#### Network Quality Report...
+  This tool runs the macOS Network Quality command line tool using the options configured below. It may take some time 
+  for the results to appear in the Indigo events log. 
+
+  * **Download** - Run a download test.
+  * **Upload** - Run an upload test.
+  * **Private Relay** - Use iCloud Private Relay.
+  * **Sequential Tests** - Run tests sequentially instead of parallel upload/download.
+  * **Verbose** - Verbose output.
+  * **Verification** - Disable verification of the server identity via TLS.
+
+  Report output depends on the options selected. The resulting report is output to the Indigo Events log but is not
+  otherwise retained. The following shows the result using the default options.
+
+  ```text
+  ==== SUMMARY ====
+  Uplink capacity: 17.834 Mbps
+  Downlink capacity: 131.717 Mbps
+  Responsiveness: Low (652.174 milliseconds | 92 RPM)
+  Idle Latency: 57.167 milliseconds | 1052 RPM
+  ```
+  For more information on the Network Quality tool, type `man networkQuality` at the Terminal command prompt.
+
+  > [!IMPORTANT]
+  > The Network Quality tool requires macOS Monterey (12.0) or later.
 
 #### Object Inspection...  
   Selecting the _**Object Inspection**_ tool will cause a dialog box to open which contains two dropdown lists: 
