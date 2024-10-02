@@ -745,15 +745,6 @@
   the "Enable Subscribe to Changes" checkbox when you are not actively using the tool to reduce the amount of traffic 
   between the server and the plugin. The list of IDs will be retained even if you have disabled the tool.  
 
-#### Substitution Generator...  
-  Selecting the _**Substitution Generator**_ will cause a dialog box to open which contains two dropdown lists: 1) a 
-  list of available Indigo devices and variables and a list of available values for that device or variable (note that 
-  Indigo variables have only) one value. After selecting the device or variable and value to substitute, click the 
-  Generate Substitution button. The resulting substitution string will be written to the Indigo events log. Note: not 
-  all devices will have values suited for substitutions.
-
-    Indigo Device Substitution: %%d:679433874:windStringMetric%%
-
 ---
 
 #### Display Plugin Information
