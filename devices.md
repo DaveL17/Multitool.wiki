@@ -1,9 +1,45 @@
 
+## Network Ping Device
+![Network Ping Device](img/img_network_ping_device_config.png)  
+
+  The Network Ping Device is used as the basis for tracking the user's ability to ping a network device. Upon creating a
+  new device, a configuration dialog will appear to enter the IP or hostname of the target. Three common constructs are 
+  supported. Only one target is allowed per device. The purpose of the device is to become a part of a broader 
+  monitoring scheme rather than a tracking device on its own. Note that the device does not track anything other than 
+  its online state (or, more accurately your ability to reach it.) Note that it doesn't track things like response 
+  times, packet loss, or anything like that.
+  * `IP`: 10.0.1.1  
+  * `Hostname`: google.com  
+  * `Hosts Alias:` MyIndigoServer
+
+  There is currently only one Network Ping Device state `status` which contains the current state of the target resource.
+  If the ping is successful, the state will be set to `true`. If not, it will be set to 'false'.  The state is a boolean,
+  so it will work with simple Python logic:
+
+    dev = indigo.devices [12345678]
+    status = dev.states['status']
+    if not status:
+        # do something
+
+  ### Network Ping Device Actions
+  To initiate a network ping, create a new Indigo Action Group, select the Network Ping Report action under the
+  Multitool Actions menu, and select the Network Ping Device you want to run. Once the Action item is created, you can 
+  then call it as a part of a broader automation scheme where the device/action combo can be used to establish whether 
+  a target resource is available.
+
+  If you want to test a target resource at regular intervals, create an Action within an Indigo Schedule. 
+
+  ### Network Ping Device Triggers
+  If you create a Network Ping Device Trigger, whenever a target resource is reported as offline (or False), the event 
+  will be triggered. The process goes like this:
+
+  Device Update Action > Device Updated > Device Status is False > Device Trigger is Fired  
+
 ## Network Quality Device
 
 ![Network Quality Device Config](img/img_network_quality_device.png)
 
-  The Network Quality Device presents a more structural method to track Network Quality Test results. It implements the 
+  The Network Quality Device presents a more structured method to track Network Quality Test results. It implements the 
   same tests as the Network Quality Report menu item, but retains the results within the device's custom states. The 
   options to configure the test are the same for both tools.
 
