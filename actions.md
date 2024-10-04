@@ -91,12 +91,12 @@
 #### Call Using `indigo.executeAction`:
   Calling the "Test Action Return" action from code is straightforward:
 
-  ```python
-  plugin_id = "com.fogbert.indigoplugin.multitool"
-  plugin = indigo.server.getPlugin(plugin_id)
-  reply = plugin.executeAction("test_action_return", props={'return_value': 'dict'})
-  indigo.server.log(f"{reply}")
-  ```
+```python
+plugin_id = "com.fogbert.indigoplugin.multitool"
+plugin = indigo.server.getPlugin(plugin_id)
+reply = plugin.executeAction("test_action_return", props={'return_value': 'dict'})
+indigo.server.log(f"{reply}")
+```
   See the [Indigo documentation](https://www.indigodomo.com/docs/plugin_scripting_tutorial#scripting_indigo_plugins) 
   for more information on using the `indigo.executeAction` command.
 
