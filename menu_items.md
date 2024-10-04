@@ -220,6 +220,12 @@
   in the Indigo Events Log. For more information on the NetworkQuality command line tool, open a terminal session and 
   type `man networkQuality`.
 
+#### Network Ping Host
+  Selecting the _**Network Ping Host...**_ tool will cause a dialog box to open which contains two options to configure 
+  how the test will be done. Enter the `Hostname` you want to ping and the `Timeout` in seconds you want the test to 
+  wait before declaring a host is offline. The test will block until completed, so there is a 5-second limit. For 
+  timeouts greater than 5 seconds, you should create a ping device and test against that.
+
 #### Object Inspection...  
   Selecting the _**Object Inspection**_ tool will cause a dialog box to open which contains two dropdown lists: 
   1) a dropdown list of object classes (Actions, Control Pages, Devices, Schedules, Triggers, Variables), and 
@@ -344,7 +350,7 @@
 
   Selecting the _**Scripts (Embedded)**_ tool will cause a dialog box to open which allows the user to enter a search 
   string and, when executed, the tool will identify all Actions, Control Pages, Triggers, and Schedules that contain 
-  embedded scripts that contain the search term (the search term is a simple literal string. To see all objects with 
+  embedded scripts that contain the search term (the search term is a simple literal string). To see all objects with 
   embedded scripts, leave the search field blank. The report will be printed to the Indigo Events log.
 
     Indigo Objects with Embedded Scripts
