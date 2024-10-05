@@ -2,19 +2,22 @@
 ## Network Ping Device
 ![Network Ping Device](img/img_network_ping_device_config.png)  
 
-  The Network Ping Device is used as the basis for tracking the user's ability to ping a network device. Upon creating a
-  new device, a configuration dialog will appear to enter the IP or hostname of the target. Three common constructs are 
+  The Network Ping Device is used as the basis for tracking the ability to ping a network device. Upon creating a
+  new device, a configuration dialog will appear to enter the IP or hostname of the target. Three common formats are 
   supported. Only one target is allowed per device. The purpose of the device is to become a part of a broader 
   monitoring scheme rather than a tracking device on its own. Note that the device does not track anything other than 
   its online state (or, more accurately your ability to reach it.) Note that it doesn't track things like response 
   times, packet loss, or anything like that.
   * `IP`: 10.0.1.1  
   * `Hostname`: google.com  
-  * `Hosts Alias:` MyIndigoServer
+  * `Hosts Alias:` MyIndigoServer, localhost
 
-  There is currently only one Network Ping Device state `status` which contains the current state of the target resource.
-  If the ping is successful, the state will be set to `true`. If not, it will be set to 'false'.  The state is a boolean,
-  so it will work with simple Python logic:
+  There are two Network Ping Device states `status` which contains the current state of the target resource and 
+  `last_checke` which contains a Posix timestamp of the last ping. The `last_checked` timestamp will be largely equal to
+  Indigo's "Last Update" value, but the timestamp also serves the purpose of ensuring that something about the device is
+  changed with each ping so Last Update will change regardless of whether the `status` value remains the same.
+  If the ping is successful, the state will be set to `true`. If not, it'll be set to `false`.  The state is a boolean,
+  so it'll work with simple Python logic:
 
     dev = indigo.devices [12345678]
     status = dev.states['status']
