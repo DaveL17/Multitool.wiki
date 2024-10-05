@@ -199,11 +199,12 @@
   Actions, etc.) to be printed to the Indigo Events Log.
 
 #### Man Page...
-  The Man Page tool was deprecated with plugin version `2023.1.0` when Apple removed API access to the tool.
-
   Selecting the _**Man Page...**_ menu itme will cause a dialog box to appear where you can enter terminal commands; 
   clicking on the <kbd>Execute</kbd> button will cause the corresponding man page to appear. Use cautiously as there is 
   no filtering for invalid commands.
+
+  > [!IMPORTANT]
+  > The Network Quality tool requires macOS Monterey (12.0) or later.
 
 #### Methods-Indigo Base... and Methods - Plugin Base...  
   Selecting the _**Method Signature**_ menu item will cause a dialog box to open which displays a dropdown list of all 
@@ -345,8 +346,7 @@
   cannot be undone.
 
 #### Scripts (Embedded)
-
-  The _**Scripts (Embedded)**_ tool was added with plugin version `2024.1.0`.
+ The _**Scripts (Embedded)**_ tool was added with plugin version `2024.1.0`.
 
   Selecting the _**Scripts (Embedded)**_ tool will cause a dialog box to open which allows the user to enter a search 
   string and, when executed, the tool will identify all Actions, Control Pages, Triggers, and Schedules that contain 
@@ -420,8 +420,6 @@
   between the server and the plugin. The list of IDs will be retained even if you have disabled the tool.  
 
 #### Substitution Generator...  
-  The Substitution Generator menu item was deprecated with Indigo `2024.1.0` and plugin version `2024.1.0`.
-
   Selecting the _**Substitution Generator**_ will cause a dialog box to open which contains two dropdown lists: 1) a 
   list of available Indigo devices and variables and a list of available values for that device or variable (note that 
   Indigo variables have only) one value. After selecting the device or variable and value to substitute, click the 
@@ -429,6 +427,9 @@
   all devices will have values suited for substitutions.
 
     Indigo Device Substitution: %%d:679433874:windStringMetric%%
+
+  > [!IMPORTANT]
+  > The Substitution Generator menu item was deprecated with Indigo `2024.1.0` and plugin version `2024.1.0`.
 
 ---
 
