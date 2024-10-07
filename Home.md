@@ -1,12 +1,15 @@
 # ![Logo](https://github.com/DaveL17/Multitool/wiki/img/img_multitool_logo.png)
-# ![shield](https://img.shields.io/github/release/DaveL17/Multitool.svg) ![indigo-version](https://img.shields.io/badge/Indigo-2022.1+-blueviolet.svg) ![indigo-version](https://img.shields.io/badge/Python-3.10-darkgreen.svg)
+# ![shield](https://img.shields.io/github/release/DaveL17/Multitool.svg) ![indigo-version](https://img.shields.io/badge/Indigo-2023.2+-blueviolet.svg) ![indigo-version](https://img.shields.io/badge/Python-3.11-darkgreen.svg)
 
-An eclectic set of tools and reports for Indigo Domotics Smarthome Software.
+An eclectic set of tools and reports for Indigo Domotics Smart Home Software.
 
 #### Usage
-  The Multitool Plugin uses individual plugin menu items to access an array of tools to do such things as print server 
+  The Multitool Plugin provides access an eclectic array of tools to do such things as print server 
   status information to the log, or "Object Dictionary" which prints information about the selected object (action, 
   device, etc.)
 
-  When installed, the plugin does not use any Indigo system resources unless called upon by the user.  The plugin may 
-  require access to the Internet depending on the tool used; however, many functions of the plugin do not require it.
+  When installed, the plugin doesn't use any Indigo system resources unless called upon by the user. The plugin may 
+  require access to the Internet depending on the tool used; however, most functions of the plugin don'tt require it.
+  Starting with plugin version 2024.1, one external dependency will be installed with the plugin which is called 
+  python-dotenv. This dependency is only needed for development and testing and has no effect on regular use of the 
+  plugin.
