@@ -9,7 +9,7 @@ An eclectic set of tools and reports for Indigo Domotics Smart Home Software.
   device, etc.)
 
   When installed, the plugin doesn't use any Indigo system resources unless called upon by the user. The plugin may 
-  require access to the Internet depending on the tool used; however, most functions of the plugin don'tt require it.
+  require access to the Internet depending on the tool used; however, most functions of the plugin don't require it.
   Starting with plugin version 2024.1, one external dependency will be installed with the plugin which is called 
   python-dotenv. This dependency is only needed for development and testing and has no effect on regular use of the 
   plugin.
