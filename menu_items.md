@@ -1,5 +1,5 @@
-![Plugin Menu Items](img/img_plugin_menu_items.png)
-
+## Menu Items
+<img align="right" src="https://github.com/DaveL17/Multitool/wiki/img/img_plugin_menu_items.png">
   The following description assumes that you have the plugin enabled in Indigo.
 
 #### Disable
@@ -31,7 +31,7 @@
   Select this option to open this wiki.
 
 ---
-
+### Tools
   The remaining menu items are the Multitool Plugin tools (and hence, the purpose for the plugin.) Menu items followed 
   by an ellipsis will cause a dialog box to open (requiring additional steps). Menu items without an ellipsis will be 
   executed immediately. 
