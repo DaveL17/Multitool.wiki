@@ -1,7 +1,7 @@
 # ![Logo](https://github.com/DaveL17/Multitool/wiki/img/img_multitool_logo.png)
 # ![shield](https://img.shields.io/github/release/DaveL17/Multitool.svg) ![indigo-version](https://img.shields.io/badge/Indigo-2023.2+-blueviolet.svg) ![indigo-version](https://img.shields.io/badge/Python-3.11-darkgreen.svg)
 
-An eclectic set of tools and reports for Indigo Domotics Smart Home Software.
+An eclectic set of tools and reports for the Indigo Smart Home Software platform.
 
 #### Usage
   The Multitool Plugin provides access an eclectic array of tools to do such things as print server 
