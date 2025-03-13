@@ -1,5 +1,5 @@
 ## Menu Items
-<img align="right" src="https://github.com/DaveL17/Multitool/wiki/img/img_plugin_menu_items.png">
+<img align="right" src="https://github.com/DaveL17/Multitool/wiki/img/img_plugin_menu_items.png" alt="Plugin Menu">
   The following description assumes that you have the plugin enabled in Indigo.
 
 #### Disable
@@ -198,8 +198,40 @@
   Selecting the _**Indigo Inventory**_ menu item will cause a complete list of all Indigo objects (Devices, Schedules, 
   Actions, etc.) to be printed to the Indigo Events Log.
 
+#### Lorem Ipsum
+  Selecting the _**Lorem Ipsum**_ menu item will cause a dialog box to appear where you can select among three options:
+
+  ##### Sentence - generates one sentence of text.
+  ```
+  Multitool                       =====================================  Lorem Ipsum Output  =====================================
+  Multitool                       Velit sit porro velit labore ipsum non ipsum.
+  ```
+  ##### Paragraph - generates one paragraph of text.
+  ```
+  Multitool                       =====================================  Lorem Ipsum Output  =====================================
+  Multitool                       Sed voluptatem voluptatem tempora. Neque quaerat neque etincidunt numquam modi sit. Numquam voluptatem ut velit. Quiquia neque sit quaerat sed adipisci. Velit quisquam quiquia ut eius neque ut.
+  ```
+  ##### Text - generates multiple paragraphs of text.
+  ```
+  Multitool                       =====================================  Lorem Ipsum Output  =====================================
+  Multitool                       Neque porro dolor voluptatem quiquia adipisci. Consectetur numquam voluptatem tempora. Dolorem dolore velit non quaerat dolore. Numquam sed non labore neque labore. Sit amet magnam neque quisquam eius labore. Neque velit ut numquam porro. Aliquam eius adipisci magnam eius labore non. Eius velit sit quiquia porro amet ut. Etincidunt adipisci sed velit quisquam non tempora.
+
+  Voluptatem neque modi ut. Magnam etincidunt dolorem amet est quaerat. Est non amet dolorem modi magnam quiquia. Neque sed numquam sed quiquia aliquam aliquam dolore. Numquam dolor amet tempora consectetur.
+
+  Etincidunt voluptatem dolore porro. Modi neque consectetur ipsum. Est aliquam modi magnam voluptatem modi. Modi aliquam tempora magnam consectetur. Non est dolorem neque dolor est porro eius. Labore consectetur adipisci sed. Modi magnam amet quiquia.
+
+  Eius non dolorem adipisci quisquam labore. Tempora neque numquam aliquam sed labore magnam. Magnam ipsum amet ut labore consectetur. Etincidunt magnam velit ut modi magnam dolor. Aliquam aliquam voluptatem voluptatem neque.
+
+  Amet quisquam neque magnam est velit. Neque dolore voluptatem numquam magnam velit sit. Etincidunt quiquia dolore est est. Etincidunt sit tempora dolore dolore velit. Labore voluptatem magnam eius. Tempora aliquam dolor neque amet non. Dolorem sit etincidunt eius non. Quisquam quisquam sit adipisci dolorem quiquia. Voluptatem aliquam neque voluptatem.
+
+  Tempora aliquam aliquam neque amet. Magnam amet dolore modi numquam. Numquam ut numquam voluptatem porro numquam. Consectetur ut dolore quaerat consectetur. Dolore adipisci velit magnam magnam eius. Quaerat modi sed tempora ut quisquam non.
+  ```
+  After selecting the desired output, click Execute and the requested text will be output to the Indigo Events Log.
+
+  The Lorem Ipsum tools is based on the Python `lorem` library. credit: https://github.com/sfischer13/python-lorem
+
 #### Man Page...
-  Selecting the _**Man Page...**_ menu itme will cause a dialog box to appear where you can enter terminal commands; 
+  Selecting the _**Man Page...**_ menu item will cause a dialog box to appear where you can enter terminal commands; 
   clicking on the <kbd>Execute</kbd> button will cause the corresponding man page to appear. Use cautiously as there is 
   no filtering for invalid commands.
 
