@@ -31,12 +31,19 @@
   Select this option to open this wiki.
 
 ---
+
 ### Tools
   The remaining menu items are the Multitool Plugin tools (and hence, the purpose for the plugin.) Menu items followed 
   by an ellipsis will cause a dialog box to open (requiring additional steps). Menu items without an ellipsis will be 
   executed immediately. 
  
-#### About Indigo
+---
+
+#### Reports...
+  Selecting the _**Reports**_ menu item will open a dialog where you can select from a number of Multitool reports.
+  select the desired report from the dropdown menu and then click the <kbd>Execute</kbd> button.
+
+##### About Indigo
   Selecting the _**About Indigo**_ menu item will cause Indigo status information to be printed to the log. The 
   information will look something like this:
 
@@ -50,7 +57,7 @@
     Latitude and Longitude: 12.3456789/-23.4567890
     Connection Good.
 
-#### Battery Level Report
+##### Battery Level Report
   Selecting the _**Battery Level Report**_ menu item will cause a simple report to be written to the Indigo Events Log 
   which will show the current battery level state for battery-powered Z-Wave devices.  If no  battery-powered devices 
   are found, the plugin will note that. The output:
@@ -73,6 +80,66 @@
 
   *Note that Insteon devices have been purposefully left off this list due to their inability to report battery level 
   accurately.*
+
+##### Environment Path  
+  Selecting the _**Environment Path**_ menu item will cause the Indigo server machines' environment path variable to be 
+  written to the event log. The result is printed in its original order and also as a sorted list (to make it easier to 
+  find path elements.)
+
+    ====================================================== Current System Path =======================================================
+    /Library/Application Support/Perceptive Automation/Indigo 7/Plugins/Multitool.indigoPlugin/Contents/Server Plugin
+    /Applications/PyCharm.app/Contents/debug-eggs/pycharm-debug.egg
+    /Library/Application Support/Perceptive Automation/Indigo 7/IndigoPluginHost.app/Contents/PlugIns
+    /Library/Python/2.7/site-packages/BeautifulSoup-3.2.1-py2.7.egg
+    /Library/Python/2.7/site-packages/simplejson-3.6.5-py2.7-macosx-10.9-intel.egg
+    (etc.)
+
+##### Indigo Inventory
+  Selecting the _**Indigo Inventory**_ menu item will cause a complete list of all Indigo objects (Devices, Schedules, 
+  Actions, etc.) to be printed to the Indigo Events Log.
+
+##### Plugin Inventory  
+  Selecting the _**Plugin Inventory**_ menu item will cause a list of installed plugins to be written to the Indigo 
+  event log. The list contains all installed plugins, with enabled plugins listed first.
+
+    ======================================================= Installed Plugins ========================================================
+    ('com.fogbert.indigoplugin.multitool', 'Multitool')
+    ('com.perceptiveautomation.indigoplugin.airfoilpro', 'Airfoil Pro [Disabled]')
+    ('com.fogbert.indigoplugin.announcements', 'Announcements [Disabled]')
+    ('com.fogbert.indigoplugin.bikeShare', 'Bike Share [Disabled]')
+    ('com.perceptiveautomation.indigoplugin.easydaq-usb-relay-cards', 'EasyDAQ Relay Card [Disabled]')
+    ('com.fogbert.indigoplugin.GhostXML', 'GhostXML [Disabled]')
+    ('com.indigodomo.indigoserver', 'Global Property Manager [Disabled]')
+    ('com.fogbert.indigoplugin.groupedDevicePlugin', 'Grouped Device [Disabled]')
+    ('com.perceptiveautomation.indigoplugin.growl', 'Growl [Disabled]')
+    ('com.perceptiveautomation.indigoplugin.iCalAlarmProcessor', 'iCal Alarm Processor [Disabled]')
+    ('com.perceptiveautomation.indigoplugin.itunes', 'iTunes [Disabled]')
+
+##### Plugins Online  
+  Selecting the _**Plugins Online**_ menu item will cause a list of currently enabled plugins to be writen to the 
+  Indigo event log. The list contains useful process information.
+
+    =============================== Running Plugins ================================
+    501   991   990   0 Tue07AM ??         3:01.27 /Library/Application Support/Perceptive Automation/Indigo 7/IndigoPluginHost.app/Contents/MacOS/IndigoPluginHost -p1176 -f.Action Collection.indigoPlugin
+    501  8643   990   0  6:50AM ??         0:02.12 /Library/Application Support/Perceptive Automation/Indigo 7/IndigoPluginHost.app/Contents/MacOS/IndigoPluginHost -p1176 -fMultitool.indigoPlugin
+
+#### Display Plugin Information
+  Selecting the _**Display Plugin Information**_ menu item will print select plugin environment information to the 
+  Indigo Events Log. This information is helpful when reporting bugs.
+  
+     
+     Multitool                     =================================================== Plugin Environment Information ====================================================
+                                   Plugin name:                    Multitool
+                                   Plugin version:                 2022.1.4
+                                   Plugin ID:                      com.fogbert.indigoplugin.multitool
+                                   Indigo version:                 2022.1.1
+                                   Architecture:                   x86_64
+                                   Python version:                 3.10.2 (v3.10.2:a58ebcc701, Jan 13 2022, 14:50:16) [Clang 13.0.0 (clang-1300.0.29.30)]
+                                   Mac OS Version:                 12.4
+                                   Process ID:                     24439
+                                   =======================================================================================================================================
+
+---
 
 #### Color Picker...  
   Selecting the _**Color Picker**_ menu item will cause a dialog box to open which displays the Indigo color selector 
@@ -175,28 +242,11 @@
          Success : true (bool)
          TimeDelta : 20 (integer) 
 
-#### Environment Path  
-  Selecting the _**Environment Path**_ menu item will cause the Indigo server machines' environment path variable to be 
-  written to the event log. The result is printed in its original order and also as a sorted list (to make it easier to 
-  find path elements.)
-
-    ====================================================== Current System Path =======================================================
-    /Library/Application Support/Perceptive Automation/Indigo 7/Plugins/Multitool.indigoPlugin/Contents/Server Plugin
-    /Applications/PyCharm.app/Contents/debug-eggs/pycharm-debug.egg
-    /Library/Application Support/Perceptive Automation/Indigo 7/IndigoPluginHost.app/Contents/PlugIns
-    /Library/Python/2.7/site-packages/BeautifulSoup-3.2.1-py2.7.egg
-    /Library/Python/2.7/site-packages/simplejson-3.6.5-py2.7-macosx-10.9-intel.egg
-    (etc.)
-
 #### Error Inventory...  
   Selecting the _**Error Inventory**_ menu item will cause a dialog box to open which provide instructions for using 
   the tool. Selecting the Execute button will cause the plugin to examine the current Indigo log file for lines that 
   contain error messages. The parsed list of error messages will be written to a new file within the Indigo logs folder 
   called `error_inventory.txt`.
-
-#### Indigo Inventory
-  Selecting the _**Indigo Inventory**_ menu item will cause a complete list of all Indigo objects (Devices, Schedules, 
-  Actions, etc.) to be printed to the Indigo Events Log.
 
 #### Lorem Ipsum
   Selecting the _**Lorem Ipsum**_ menu item will cause a dialog box to appear where you can select among three options:
@@ -236,7 +286,7 @@
   no filtering for invalid commands.
 
   > [!IMPORTANT]
-  > The Network Quality tool requires macOS Monterey (12.0) or later.
+  > The Man Page tool has been deprecated because MacOS no longer supports scripting its display.
 
 #### Methods-Indigo Base... and Methods - Plugin Base...  
   Selecting the _**Method Signature**_ menu item will cause a dialog box to open which displays a dropdown list of all 
@@ -462,21 +512,3 @@
 
   > [!IMPORTANT]
   > The Substitution Generator menu item was deprecated with Indigo `2024.1.0` and plugin version `2024.1.0`.
-
----
-
-#### Display Plugin Information
-  Selecting the _**Display Plugin Information**_ menu item will print select plugin environment information to the 
-  Indigo Events Log. This information is helpful when reporting bugs.
-  
-     
-     Multitool                     =================================================== Plugin Environment Information ====================================================
-                                   Plugin name:                    Multitool
-                                   Plugin version:                 2022.1.4
-                                   Plugin ID:                      com.fogbert.indigoplugin.multitool
-                                   Indigo version:                 2022.1.1
-                                   Architecture:                   x86_64
-                                   Python version:                 3.10.2 (v3.10.2:a58ebcc701, Jan 13 2022, 14:50:16) [Clang 13.0.0 (clang-1300.0.29.30)]
-                                   Mac OS Version:                 12.4
-                                   Process ID:                     24439
-                                   =======================================================================================================================================

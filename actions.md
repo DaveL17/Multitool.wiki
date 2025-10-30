@@ -1,3 +1,9 @@
+### Send Report > Battery Level Report
+The "Send Report > Battery Level Report" action will send a complete battery level report (for Z-Wave devices only) to
+the specified email address. You can send the report to multiple addresses (separate each address with a comma) and the 
+"Email Address" field supports Indigo substitutions. For example, if you have the target email address in an Indigo 
+variable, the substitution string would be `%%v:12345678%%` (replace the number with your variable's ID.)
+
 ### Modify Numeric Variable
   The "Modify Numeric Variable" action item is used to change the value of an Indigo   variable based on a mathematical 
   formula.  The variable value must be a real number and the formula must use one or more of the following arithmetic 
