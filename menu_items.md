@@ -123,7 +123,20 @@
     501   991   990   0 Tue07AM ??         3:01.27 /Library/Application Support/Perceptive Automation/Indigo 7/IndigoPluginHost.app/Contents/MacOS/IndigoPluginHost -p1176 -f.Action Collection.indigoPlugin
     501  8643   990   0  6:50AM ??         0:02.12 /Library/Application Support/Perceptive Automation/Indigo 7/IndigoPluginHost.app/Contents/MacOS/IndigoPluginHost -p1176 -fMultitool.indigoPlugin
 
-#### Display Plugin Information
+##### Pip Freeze
+  Selecting the _**Pip Freeze**_ menu item will cause a `pip3 freeze` report to be output to the Indigo event log. 
+
+    =====================================  pip freeze Output  =====================================
+    aiofiles==25.1.0
+    anyio==4.12.0
+    certifi==2025.11.12
+    cffi==2.0.0
+    charset-normalizer==3.4.4
+    contourpy==1.3.3
+    cryptography==46.0.3
+    ...
+
+##### Display Plugin Information
   Selecting the _**Display Plugin Information**_ menu item will print select plugin environment information to the 
   Indigo Events Log. This information is helpful when reporting bugs.
   
@@ -159,7 +172,7 @@
   all Indigo devices. Select a device and click Execute. Indigo will send a beep request to the selected device.  Note: 
   not all devices will support the beep request.
 
-#### Device Dependencies...  \[Deprecated in v2022.1.8 - see the [#Object Inspection...](#Object-Inspection-1)\]
+#### Device Dependencies...  \[Deprecated in v2022.1.8 - see the [Object Inspection...](#object-inspection)\]
   Selecting the _**Device Dependencies**_ menu item will cause a dialog box to open which displays a dropdown list 
   containing all Indigo devices. Select a device and click Execute. A dictionary of the current device dependencies 
   will be written to the log.
@@ -286,7 +299,7 @@
   no filtering for invalid commands.
 
   > [!IMPORTANT]
-  > The Man Page tool has been deprecated because MacOS no longer supports scripting its display.
+  > The Man Page tool has been deprecated because macOS no longer supports scripting its display.
 
 #### Methods-Indigo Base... and Methods - Plugin Base...  
   Selecting the _**Method Signature**_ menu item will cause a dialog box to open which displays a dropdown list of all 
