@@ -12,8 +12,8 @@
   * `Hostname`: google.com  
   * `Hosts Alias:` MyIndigoServer, localhost
 
-  There are two Network Ping Device states `status` which contains the current state of the target resource and 
-  `last_checke` which contains a Posix timestamp of the last ping. The `last_checked` timestamp will be largely equal to
+  There are two Network Ping Device states `status` which contains the current state of the target resource and
+  `last_checked` which contains a Posix timestamp of the last ping. The `last_checked` timestamp will be largely equal to
   Indigo's "Last Update" value, but the timestamp also serves the purpose of ensuring that something about the device is
   changed with each ping so Last Update will change regardless of whether the `status` value remains the same.
   If the ping is successful, the state will be set to `true`. If not, it'll be set to `false`.  The state is a boolean,
@@ -77,7 +77,7 @@ Alternatively, you can run tests on demand by using the Network Quality Report p
 
 From the man page:
 
-* **base_rt** - The calculated idle latency of the test run (in milliseconds).
+* **base_rtt** - The calculated idle latency of the test run (in milliseconds).
 * **dl_throughput** - The measured downlink throughput (in bytes per second).
 * **elapsed_time** - The time in seconds that it took to run the test.
 * **end_date** - Time when test run was completed (in local time).

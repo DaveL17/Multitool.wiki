@@ -68,8 +68,8 @@ variable, the substitution string would be `%%v:12345678%%` (replace the number 
   Minutes = `0`  
   Seconds = `0`  
 
-  Initial Value:  `2019-05-26 02:57:24.974913`  
-  Result:  `2019-05-27 01:57:24.974913`
+  Initial Value:  `2019-05-26 02:57:24.974913`
+  Result:  `2019-05-25 03:57:24.974913`
 
   The "Modify Time Variable" action item was added with v1.0.26 of the plugin.
 

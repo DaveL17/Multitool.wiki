@@ -410,31 +410,6 @@
    ================================================================================
 ```
 
-#### Plugin Inventory  
-  Selecting the _**Plugin Inventory**_ menu item will cause a list of installed plugins to be written to the Indigo 
-  event log. The list contains all installed plugins, with enabled plugins listed first.
-
-    ======================================================= Installed Plugins ========================================================
-    ('com.fogbert.indigoplugin.multitool', 'Multitool')
-    ('com.perceptiveautomation.indigoplugin.airfoilpro', 'Airfoil Pro [Disabled]')
-    ('com.fogbert.indigoplugin.announcements', 'Announcements [Disabled]')
-    ('com.fogbert.indigoplugin.bikeShare', 'Bike Share [Disabled]')
-    ('com.perceptiveautomation.indigoplugin.easydaq-usb-relay-cards', 'EasyDAQ Relay Card [Disabled]')
-    ('com.fogbert.indigoplugin.GhostXML', 'GhostXML [Disabled]')
-    ('com.indigodomo.indigoserver', 'Global Property Manager [Disabled]')
-    ('com.fogbert.indigoplugin.groupedDevicePlugin', 'Grouped Device [Disabled]')
-    ('com.perceptiveautomation.indigoplugin.growl', 'Growl [Disabled]')
-    ('com.perceptiveautomation.indigoplugin.iCalAlarmProcessor', 'iCal Alarm Processor [Disabled]')
-    ('com.perceptiveautomation.indigoplugin.itunes', 'iTunes [Disabled]')
-
-#### Plugins Online  
-  Selecting the _**Plugins Online**_ menu item will cause a list of currently enabled plugins to be writen to the 
-  Indigo event log. The list contains useful process information.
-
-    =============================== Running Plugins ================================
-    501   991   990   0 Tue07AM ??         3:01.27 /Library/Application Support/Perceptive Automation/Indigo 7/IndigoPluginHost.app/Contents/MacOS/IndigoPluginHost -p1176 -f.Action Collection.indigoPlugin
-    501  8643   990   0  6:50AM ??         0:02.12 /Library/Application Support/Perceptive Automation/Indigo 7/IndigoPluginHost.app/Contents/MacOS/IndigoPluginHost -p1176 -fMultitool.indigoPlugin
-
 #### Remove Delayed Actions...  
   Selecting the _**Remove Delayed Actions**_ menu item will cause a dialog box to open which allows the user to elect 
   to remove all delayed Actions from the Indigo queue. The dialog contains a warning that removing delayed cations 
