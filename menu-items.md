@@ -1,51 +1,51 @@
 ## Menu Items
 <img align="right" src="https://github.com/DaveL17/Multitool/wiki/img/img_plugin_menu_items.png" alt="Plugin Menu">
-  The following description assumes that you have the plugin enabled in Indigo.
+The following description assumes that you have the plugin enabled in Indigo.
 
 #### Disable
-  Select this option to disable the plugin.
+Select this option to disable the plugin.
 
-#### Reload  
-  Select this option to reload the plugin.
+#### Reload
+Select this option to reload the plugin.
 
-#### Reload in Debugger  
-  Select this option to reload the plugin in debugging mode. *This option will only appear when debugging menus are 
-  activated from the Indigo "Manage Plugins" menu*.
+#### Reload in Debugger
+Select this option to reload the plugin in debugging mode. *This option will only appear when debugging menus are
+activated from the Indigo "Manage Plugins" menu*.
 
-#### Reload in Interactive Shell  
-  Select this option to load the plugin in interactive shell mode. *This option will only appear when debugging menus 
-  are activated from the Indigo "Manage Plugins" menu*.
+#### Reload in Interactive Shell
+Select this option to load the plugin in interactive shell mode. *This option will only appear when debugging menus
+are activated from the Indigo "Manage Plugins" menu*.
 
 ---
 
-#### Configure...  
-  Select this option to open the [plugin configuration dialog](https://github.com/DaveL17/Multitool/wiki/configuration).
+#### Configure...
+Select this option to open the [plugin configuration dialog](https://github.com/DaveL17/Multitool/wiki/configuration).
 
 #### Show in Plugin Store...
-  Select this option to navigate to the Indigo Plugin Store page for the Multitool plugin.
+Select this option to navigate to the Indigo Plugin Store page for the Multitool plugin.
 
 #### Copy Plugin ID
-  Select this option to obtain a copy of the Indigo Plugin ID which is `com.fogbert.indigoplugin.Multitool`
+Select this option to obtain a copy of the Indigo Plugin ID which is `com.fogbert.indigoplugin.multitool`
 
-#### About Multitool (version)  
-  Select this option to open this wiki.
+#### About Multitool (version)
+Select this option to open this wiki.
 
 ---
 
 ### Tools
-  The remaining menu items are the Multitool Plugin tools (and hence, the purpose for the plugin.) Menu items followed 
-  by an ellipsis will cause a dialog box to open (requiring additional steps). Menu items without an ellipsis will be 
-  executed immediately. 
- 
+The remaining menu items are the Multitool Plugin tools (and hence, the purpose for the plugin.) Menu items followed
+by an ellipsis will cause a dialog box to open (requiring additional steps). Menu items without an ellipsis will be
+executed immediately.
+
 ---
 
 #### Reports...
-  Selecting the _**Reports**_ menu item will open a dialog where you can select from a number of Multitool reports.
-  select the desired report from the dropdown menu and then click the <kbd>Execute</kbd> button.
+Selecting the _**Reports**_ menu item will open a dialog where you can select from a number of Multitool reports.
+Select the desired report from the dropdown menu and then click the <kbd>Execute</kbd> button.
 
 ##### About Indigo
-  Selecting the _**About Indigo**_ menu item will cause Indigo status information to be printed to the log. The 
-  information will look something like this:
+Selecting the _**About Indigo**_ menu item will cause Indigo status information to be printed to the log. The
+information will look something like this:
 
     =================================================== Indigo Status Information ====================================================
     Server Version: 2022.1.0
@@ -58,9 +58,9 @@
     Connection Good.
 
 ##### Battery Level Report
-  Selecting the _**Battery Level Report**_ menu item will cause a simple report to be written to the Indigo Events Log 
-  which will show the current battery level state for battery-powered Z-Wave devices.  If no  battery-powered devices 
-  are found, the plugin will note that. The output:
+Selecting the _**Battery Level Report**_ menu item will cause a simple report to be written to the Indigo Events Log
+which will show the current battery level state for battery-powered Z-Wave devices. If no battery-powered devices are
+found, the plugin will note that. The output:
 
     ======================================= Battery Level Report =======================================
     Basement - Flood (Water)   |--------------------------------------------------| 100%
@@ -78,13 +78,13 @@
     Outdoor - Luminance        |--------------------------------------------------| 100%
     Parlor - Motion            |--------------------------------------------------| 100%
 
-  *Note that Insteon devices have been purposefully left off this list due to their inability to report battery level 
-  accurately.*
+*Note that Insteon devices have been purposefully left off this list due to their inability to report battery level
+accurately.*
 
-##### Environment Path  
-  Selecting the _**Environment Path**_ menu item will cause the Indigo server machines' environment path variable to be 
-  written to the event log. The result is printed in its original order and also as a sorted list (to make it easier to 
-  find path elements.)
+##### Environment Path
+Selecting the _**Environment Path**_ menu item will cause the Indigo server machine's environment path variable to be
+written to the event log. The result is printed in its original order and also as a sorted list (to make it easier to
+find path elements.)
 
     ====================================================== Current System Path =======================================================
     /Library/Application Support/Perceptive Automation/Indigo 7/Plugins/Multitool.indigoPlugin/Contents/Server Plugin
@@ -95,12 +95,12 @@
     (etc.)
 
 ##### Indigo Inventory
-  Selecting the _**Indigo Inventory**_ menu item will cause a complete list of all Indigo objects (Devices, Schedules, 
-  Actions, etc.) to be printed to the Indigo Events Log.
+Selecting the _**Indigo Inventory**_ menu item will cause a complete list of all Indigo objects (Devices, Schedules,
+Actions, etc.) to be printed to the Indigo Events Log.
 
-##### Plugin Inventory  
-  Selecting the _**Plugin Inventory**_ menu item will cause a list of installed plugins to be written to the Indigo 
-  event log. The list contains all installed plugins, with enabled plugins listed first.
+##### Plugin Inventory
+Selecting the _**Plugin Inventory**_ menu item will cause a list of installed plugins to be written to the Indigo
+event log. The list contains all installed plugins, with enabled plugins listed first.
 
     ======================================================= Installed Plugins ========================================================
     ('com.fogbert.indigoplugin.multitool', 'Multitool')
@@ -115,16 +115,16 @@
     ('com.perceptiveautomation.indigoplugin.iCalAlarmProcessor', 'iCal Alarm Processor [Disabled]')
     ('com.perceptiveautomation.indigoplugin.itunes', 'iTunes [Disabled]')
 
-##### Plugins Online  
-  Selecting the _**Plugins Online**_ menu item will cause a list of currently enabled plugins to be writen to the 
-  Indigo event log. The list contains useful process information.
+##### Plugins Online
+Selecting the _**Plugins Online**_ menu item will cause a list of currently enabled plugins to be written to the
+Indigo event log. The list contains useful process information.
 
     =============================== Running Plugins ================================
     501   991   990   0 Tue07AM ??         3:01.27 /Library/Application Support/Perceptive Automation/Indigo 7/IndigoPluginHost.app/Contents/MacOS/IndigoPluginHost -p1176 -f.Action Collection.indigoPlugin
     501  8643   990   0  6:50AM ??         0:02.12 /Library/Application Support/Perceptive Automation/Indigo 7/IndigoPluginHost.app/Contents/MacOS/IndigoPluginHost -p1176 -fMultitool.indigoPlugin
 
 ##### Pip Freeze
-  Selecting the _**Pip Freeze**_ menu item will cause a `pip3 freeze` report to be output to the Indigo event log. 
+Selecting the _**Pip Freeze**_ menu item will cause a `pip3 freeze` report to be output to the Indigo event log.
 
     =====================================  pip freeze Output  =====================================
     aiofiles==25.1.0
@@ -137,10 +137,9 @@
     ...
 
 ##### Display Plugin Information
-  Selecting the _**Display Plugin Information**_ menu item will print select plugin environment information to the 
-  Indigo Events Log. This information is helpful when reporting bugs.
-  
-     
+Selecting the _**Display Plugin Information**_ menu item will print select plugin environment information to the
+Indigo Events Log. This information is helpful when reporting bugs.
+
      Multitool                     =================================================== Plugin Environment Information ====================================================
                                    Plugin name:                    Multitool
                                    Plugin version:                 2022.1.4
@@ -154,28 +153,28 @@
 
 ---
 
-#### Color Picker...  
-  Selecting the _**Color Picker**_ menu item will cause a dialog box to open which displays the Indigo color selector 
-  tool. Click on the tool to open the OS X color selector, select any color, and click Execute. The  plugin will print 
-  information about the selected color to the log:
+#### Color Picker...
+Selecting the _**Color Picker**_ menu item will cause a dialog box to open which displays the Indigo color selector
+tool. Click on the tool to open the OS X color selector, select any color, and click Execute. The plugin will print
+information about the selected color to the log:
 
     Raw: 00 00 FF
     Hex: #0000FF
     RGB: (0, 0, 255)
 
-  Note: the color selector will open on the server machine and not on a remote client. Also, selecting Execute will 
-  cause the plugin dialog box to close but the OS X color selector window will remain open and will need to be closed 
-  manually.
+Note: the color selector will open on the server machine and not on a remote client. Also, selecting Execute will
+cause the plugin dialog box to close but the OS X color selector window will remain open and will need to be closed
+manually.
 
-#### Device Beep...  
-  Selecting the _**Device Beep**_ menu item will cause a dialog box to open which displays a dropdown list containing 
-  all Indigo devices. Select a device and click Execute. Indigo will send a beep request to the selected device.  Note: 
-  not all devices will support the beep request.
+#### Device Beep...
+Selecting the _**Device Beep**_ menu item will cause a dialog box to open which displays a dropdown list containing
+all Indigo devices. Select a device and click Execute. Indigo will send a beep request to the selected device. Note:
+not all devices will support the beep request.
 
 #### Device Dependencies...  \[Deprecated in v2022.1.8 - see [Object Inspection...](#object-inspection)\]
-  Selecting the _**Device Dependencies**_ menu item will cause a dialog box to open which displays a dropdown list 
-  containing all Indigo devices. Select a device and click Execute. A dictionary of the current device dependencies 
-  will be written to the log.
+Selecting the _**Device Dependencies**_ menu item will cause a dialog box to open which displays a dropdown list
+containing all Indigo devices. Select a device and click Execute. A dictionary of the current device dependencies
+will be written to the log.
 
     ================== Weather - Home Weather Dependencies ===================
     Data : (dict)
@@ -203,15 +202,15 @@
                    ID : 1920848198 (integer)
                    Name : test trigger (string)
          variables : (list)
- 
-#### Device Inventory...  
-  Selecting the _**Device Inventory**_ menu item will cause a dialog box to open which displays a dropdown list 
-  containing various device classes (such as Thermostat Devices, Z-Wave Devices, or Everything). Select the desired 
-  class and an inventory of the desired devices will be written to the Indigo log. The inventory will look something 
-  like this: 
+
+#### Device Inventory...
+Selecting the _**Device Inventory**_ menu item will cause a dialog box to open which displays a dropdown list
+containing various device classes (such as Thermostat Devices, Z-Wave Devices, or Everything). Select the desired
+class and an inventory of the desired devices will be written to the Indigo log. The inventory will look something
+like this:
 
     ==================================== Inventory of 'indigo.plugins' Devices =====================================
-    ID          Addr                  Name                                                       Last Changed       
+    ID          Addr                  Name                                                       Last Changed
     ================================================================================================================
     1317167653  [ICHATTER4]           52.45,0.04 - Almanac                                       2018-01-19 17:05:29
     1577528355  [ICHATTER4]           52.45,0.04 - Astronomy                                     2018-01-19 17:05:29
@@ -223,9 +222,9 @@
     24058256    []                    Announcements Device - Salutations                         2018-01-19 17:06:42
     1990702686  []                    Announcements Device - Weather                             2018-01-19 17:06:42
 
-#### Device Last Comm  
-  Selecting the _**Device Last Comm**_ menu item will cause a complete inventory of Indigo devices to be displayed 
-  along with information about the last known server communication (most recent comm listed first).
+#### Device Last Comm
+Selecting the _**Device Last Comm**_ menu item will cause a complete inventory of Indigo devices to be displayed
+along with information about the last known server communication (most recent comm listed first).
 
     =================================== Device Last Successful Comm ====================================
     ID            Name                                                       Last Comm Success
@@ -240,29 +239,29 @@
     470570802     San Francisco - Tide Device                                2018-01-19 17:05:33
     587990389     Televænget Weather (Copenhagen)                            2018-01-19 17:05:33
 
-  Plugin version `2022.1.5` adds a configuration dialog with a filter setting that allows the report to be limited to selected 
-  device classes (for example, only Dimmer devices). See the tool settings configuration dialog for the full list of 
-  device filters available.
+Plugin version `2022.1.5` adds a configuration dialog with a filter setting that allows the report to be limited to
+selected device classes (for example, only Dimmer devices). See the tool settings configuration dialog for the full
+list of device filters available.
 
-#### Device Ping...  
-  Selecting the _**Device Ping**_ menu item will cause a dialog box to open which displays a dropdown list containing 
-  Indigo devices. Select the device that you would like to ping and select execute. Note: not all Indigo devices 
-  support the ping function.
+#### Device Ping...
+Selecting the _**Device Ping**_ menu item will cause a dialog box to open which displays a dropdown list containing
+Indigo devices. Select the device that you would like to ping and select execute. Note: not all Indigo devices
+support the ping function.
 
     ==================== Pinging device: Workshop - Fibaro RGBW ====================
     sent "Workshop - Fibaro RGBW" ping request
     Elem : (dict)
          Success : true (bool)
-         TimeDelta : 20 (integer) 
+         TimeDelta : 20 (integer)
 
-#### Error Inventory...  
-  Selecting the _**Error Inventory**_ menu item will cause a dialog box to open which provide instructions for using 
-  the tool. Selecting the Execute button will cause the plugin to examine the current Indigo log file for lines that 
-  contain error messages. The parsed list of error messages will be written to a new file within the Indigo logs folder 
-  called `error_inventory.txt`.
+#### Error Inventory...
+Selecting the _**Error Inventory**_ menu item will cause a dialog box to open which provides instructions for using
+the tool. Selecting the Execute button will cause the plugin to examine the current Indigo log file for lines that
+contain error messages. The parsed list of error messages will be written to a new file within the Indigo logs folder
+called `error_inventory.txt`.
 
 #### Lorem Ipsum
-  Selecting the _**Lorem Ipsum**_ menu item will cause a dialog box to appear where you can select among three options:
+Selecting the _**Lorem Ipsum**_ menu item will cause a dialog box to appear where you can select among three options:
 
   ##### Sentence - generates one sentence of text.
   ```
@@ -289,55 +288,55 @@
 
   Tempora aliquam aliquam neque amet. Magnam amet dolore modi numquam. Numquam ut numquam voluptatem porro numquam. Consectetur ut dolore quaerat consectetur. Dolore adipisci velit magnam magnam eius. Quaerat modi sed tempora ut quisquam non.
   ```
-  After selecting the desired output, click Execute and the requested text will be output to the Indigo Events Log.
+After selecting the desired output, click Execute and the requested text will be output to the Indigo Events Log.
 
-  The Lorem Ipsum tools is based on the Python `lorem` library. credit: https://github.com/sfischer13/python-lorem
+The Lorem Ipsum tool is based on the Python `lorem` library. Credit: https://github.com/sfischer13/python-lorem
 
 #### Man Page...
-  Selecting the _**Man Page...**_ menu item will cause a dialog box to appear where you can enter terminal commands; 
-  clicking on the <kbd>Execute</kbd> button will cause the corresponding man page to appear. Use cautiously as there is 
-  no filtering for invalid commands.
+Selecting the _**Man Page...**_ menu item will cause a dialog box to appear where you can enter terminal commands;
+clicking on the <kbd>Execute</kbd> button will cause the corresponding man page to appear. Use cautiously as there is
+no filtering for invalid commands.
 
-  > [!IMPORTANT]
-  > The Man Page tool has been deprecated because macOS no longer supports scripting its display.
+> [!IMPORTANT]
+> The Man Page tool has been deprecated because macOS no longer supports scripting its display.
 
-#### Methods-Indigo Base... and Methods - Plugin Base...  
-  Selecting the _**Method Signature**_ menu item will cause a dialog box to open which displays a dropdown list of all 
-  available Indigo methods. Selecting a method from the list will cause the method's signature to be printed to the 
-  Indigo log. You may select as many methods as you like; when you are finished using the tool, select the Close button 
-  to exit.
+#### Methods-Indigo Base... and Methods - Plugin Base...
+Selecting the _**Method Signature**_ menu item will cause a dialog box to open which displays a dropdown list of all
+available Indigo methods. Selecting a method from the list will cause the method's signature to be printed to the
+Indigo log. You may select as many methods as you like; when you are finished using the tool, select the Close button
+to exit.
 
     self.validatePrefsConfigUi: ArgSpec(args=['self', 'valuesDict'], varargs=None, keywords=None, defaults=None)
     Docstring: None
 
 #### Network Quality Report
-  Selecting the _**Network Quality Report**_ tool will cause a dialog box to open which contains several options to 
-  configure how the test will be done. The tool calls Apple's `NetworkQuality` command line tool and prints the results 
-  in the Indigo Events Log. For more information on the NetworkQuality command line tool, open a terminal session and 
-  type `man networkQuality`.
+Selecting the _**Network Quality Report**_ tool will cause a dialog box to open which contains several options to
+configure how the test will be done. The tool calls Apple's `NetworkQuality` command line tool and prints the results
+in the Indigo Events Log. For more information on the NetworkQuality command line tool, open a terminal session and
+type `man networkQuality`.
 
 #### Network Ping Host
-  Selecting the _**Network Ping Host...**_ tool will cause a dialog box to open which contains two options to configure 
-  how the test will be done. Enter the `Hostname` you want to ping and the `Timeout` in seconds you want the test to 
-  wait before declaring a host is offline. The test will block until completed, so there is a 5-second limit. For 
-  timeouts greater than 5 seconds, you should create a ping device and test against that.
+Selecting the _**Network Ping Host...**_ tool will cause a dialog box to open which contains two options to configure
+how the test will be done. Enter the `Hostname` you want to ping and the `Timeout` in seconds you want the test to
+wait before declaring a host is offline. The test will block until completed, so there is a 5-second limit. For
+timeouts greater than 5 seconds, you should create a ping device and test against that.
 
-#### Object Inspection...  
-  Selecting the _**Object Inspection**_ tool will cause a dialog box to open which contains two dropdown lists: 
-  1) a dropdown list of object classes (Actions, Control Pages, Devices, Schedules, Triggers, Variables), and 
-  2) a dropdown list of the available objects within that class. Select an object class and an object.
+#### Object Inspection...
+Selecting the _**Object Inspection**_ tool will cause a dialog box to open which contains two dropdown lists:
+1) a dropdown list of object classes (Actions, Control Pages, Devices, Schedules, Triggers, Variables), and
+2) a dropdown list of the available objects within that class. Select an object class and an object.
 
 ##### Object Dictionary
-  Clicking the <KBD>Print Dict</KBD> button will cause the selected object's Indigo properties dictionary to be 
-  printed to the Indigo event log.
+Clicking the <KBD>Print Dict</KBD> button will cause the selected object's Indigo properties dictionary to be
+printed to the Indigo event log.
 
     ============================== WUnderstation Dict ==============================
-    
-    address : 
+
+    address :
     batteryLevel : None
     buttonGroupCount : 0
     configured : True
-    description : 
+    description :
     deviceTypeId : wunderstation
     displayStateId : onOffState
     displayStateImageSel : SensorOff
@@ -348,7 +347,7 @@
     energyAccumTimeDelta : None
     energyAccumTotal : None
     energyCurLevel : None
-    errorState : 
+    errorState :
     folderId : 1781830064
     globalProps : MetaProps : (dict)
     id : 978421449
@@ -367,27 +366,27 @@
          lastUploadTime :  (string)
          onOffState : false (bool)
          onOffState.ui : Disabled (string)
-    subModel : 
+    subModel :
     supportsAllLightsOnOff : False
     supportsAllOff : False
     supportsStatusRequest : False
     version : None
     ================================================================================
 
-##### Object Dir()...  
-  Clicking the <KBD>Print Dir</KBD> button will cause the selected object's Python Directory to be 
-  printed to the Indigo event log.
+##### Object Dir()...
+Clicking the <KBD>Print Dir</KBD> button will cause the selected object's Python Directory to be printed to the
+Indigo event log.
 
   =================================Trigger Timer==================================
-  
+
      ['__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattribute__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', 'configured', 'description', 'enabled', 'folderId', 'globalProps', 'id', 'name', 'pluginProps', 'refreshFromServer', 'remoteDisplay', 'replaceOnServer', 'replacePluginPropsOnServer', 'replaceSharedPropsOnServer', 'sharedProps', 'suppressLogging', 'upload', 'variableChangeType', 'variableId', 'variableValue']
   ================================================================================
 
-  The Object Directory tool was added with plugin `v2022.1.5`.
+The Object Directory tool was added with plugin `v2022.1.5`.
 
-##### Object Dependencies...  
-  Selecting the _**Object Dependencies**_ Select an object and click the `Print Object Dependencies` button. The object's dependencies 
-  will be written to the log.
+##### Object Dependencies...
+Select an object and click the `Print Object Dependencies` button. The object's dependencies will be written to the
+log.
 
 ```
    ======================= Living Room - Vase Dependencies ========================
@@ -410,93 +409,93 @@
    ================================================================================
 ```
 
-#### Remove Delayed Actions...  
-  Selecting the _**Remove Delayed Actions**_ menu item will cause a dialog box to open which allows the user to elect 
-  to remove all delayed Actions from the Indigo queue. The dialog contains a warning that removing delayed cations 
-  cannot be undone.
+#### Remove Delayed Actions...
+Selecting the _**Remove Delayed Actions**_ menu item will cause a dialog box to open which allows the user to elect
+to remove all delayed Actions from the Indigo queue. The dialog contains a warning that removing delayed actions
+cannot be undone.
 
 #### Scripts (Embedded)
- The _**Scripts (Embedded)**_ tool was added with plugin version `2024.1.0`.
+The _**Scripts (Embedded)**_ tool was added with plugin version `2024.1.0`.
 
-  Selecting the _**Scripts (Embedded)**_ tool will cause a dialog box to open which allows the user to enter a search 
-  string and, when executed, the tool will identify all Actions, Control Pages, Triggers, and Schedules that contain 
-  embedded scripts that contain the search term (the search term is a simple literal string). To see all objects with 
-  embedded scripts, leave the search field blank. The report will be printed to the Indigo Events log.
+Selecting the _**Scripts (Embedded)**_ tool will cause a dialog box to open which allows the user to enter a search
+string and, when executed, the tool will identify all Actions, Control Pages, Triggers, and Schedules that contain
+embedded scripts that contain the search term (the search term is a simple literal string). To see all objects with
+embedded scripts, leave the search field blank. The report will be printed to the Indigo Events log.
 
     Indigo Objects with Embedded Scripts
     Search Filter: [ None ]
     ====================== Action Groups =======================
     1346544620 - .Send HTTP API Message to Server
     148479294  - Run Shell Script - Get Calendar Events
-    
+
     ====================== Control Pages =======================
     37036932   - My Control Page
-    
+
     ======================== Schedules =========================
     1344493985 - Save NOAA State Name to Variable
     1095234019 - Send Email
-    
+
     ========================= Triggers =========================
     1697968413 - Write to log at startup
 
 #### Scripts (Linked)
-  The _**Scripts (Linked)**_ tool was added with plugin version `2024.1.0`.
+The _**Scripts (Linked)**_ tool was added with plugin version `2024.1.0`.
 
-  Selecting the _**Scripts (Linked)**_ tool will identify all Actions, Control Pages, Triggers and Schedules that 
-  contain linked scripts. There is no facility to enter a search term with this tool because the plugin does not 
-  interrogate the contents of the linked scripts. The tool will print the results to the Indigo Events log and 
-  contains the full path of the linked script.
+Selecting the _**Scripts (Linked)**_ tool will identify all Actions, Control Pages, Triggers and Schedules that
+contain linked scripts. There is no facility to enter a search term with this tool because the plugin does not
+interrogate the contents of the linked scripts. The tool will print the results to the Indigo Events log and contains
+the full path of the linked script.
 
     Indigo Objects with Linked Scripts
     ====================== Action Groups =======================
     1343982111 - Parse Log Entries [ /Library/Application Support/Perceptive Automation/Scripts/log_parse.py ]
     546229086  - Sunrise [ /Library/Application Support/Perceptive Automation/Scripts/sunrise.py ]
     1132206685 - Network Quality [ /Users/Hank/My Documents/Indigo Scripts/network_quality.py ]
-    
+
     ====================== Control Pages =======================
     37036932   - My First Control Page [ /Library/Application Support/Perceptive Automation/Scripts/control_page.py ]
-    
+
     ======================== Schedules =========================
     1525448375 - Every Hour [ /Users/Hank/My Documents/Indigo Scripts/network_quality.py ]
     1525448375 - Every Hour [ /Users/Hank/My Documents/Indigo Scripts/save_data_to_ical.py ]
-    
+
     ========================= Triggers =========================
     501213286  - Startup Reflector [ /Library/Application Support/Perceptive Automation/Scripts/reflector.py ]
 
-#### Send Status Request...  
-  Selecting the _**Send Status Request**_ menu item will cause a dialog box to open which contains a list of available 
-  Indigo devices. Select a device and then select Execute. Indigo will send a status request to the selected device. If 
-  the device supports status requests, the result of the status request will be written to the Indigo events log. Note: 
-  not all devices support status requests.
+#### Send Status Request...
+Selecting the _**Send Status Request**_ menu item will cause a dialog box to open which contains a list of available
+Indigo devices. Select a device and then select Execute. Indigo will send a status request to the selected device. If
+the device supports status requests, the result of the status request will be written to the Indigo events log. Note:
+not all devices support status requests.
 
-#### Serial Ports  
-  Selecting the _**Serial Ports**_ menu item will cause a list of available serial ports to be written to the Indigo 
-  events log.
+#### Serial Ports
+Selecting the _**Serial Ports**_ menu item will cause a list of available serial ports to be written to the Indigo
+events log.
 
     ============================= Current Serial Ports =============================
     {u'/beeper/cu.Bluetooth-Incoming-Port': u'Bluetooth-Incoming-Port'}
-    
-#### Speak String...  
-  Selecting the _**Speak String**_ menu item will cause a dialog box to open which contains a text field for use in 
-  testing strings for speech. Text entered here will be spoken on the server machine (Indigo's speech facility does not 
-  support speech for remote Indigo clients.) The tool supports Indigo's variable substitution.
 
-#### Subscribe to Changes...  
-  Indigo supports the ability to "Subscribe to Changes" to capture information when Indigo elements are changed. This 
-  tool  allows you to write these changes to the log. In order to use the tool, you must check the "Enable Subscribe to 
-  Changes" checkbox, and then you must enter a list of Indigo IDs for the devices and variables that you wish to track. 
-  Multitool will then log all changes to the tracked items to the Indigo Events log. It is recommended that you uncheck 
-  the "Enable Subscribe to Changes" checkbox when you are not actively using the tool to reduce the amount of traffic 
-  between the server and the plugin. The list of IDs will be retained even if you have disabled the tool.  
+#### Speak String...
+Selecting the _**Speak String**_ menu item will cause a dialog box to open which contains a text field for use in
+testing strings for speech. Text entered here will be spoken on the server machine (Indigo's speech facility does not
+support speech for remote Indigo clients.) The tool supports Indigo's variable substitution.
 
-#### Substitution Generator...  
-  Selecting the _**Substitution Generator**_ will cause a dialog box to open which contains two dropdown lists: 1) a 
-  list of available Indigo devices and variables and a list of available values for that device or variable (note that 
-  Indigo variables have only) one value. After selecting the device or variable and value to substitute, click the 
-  Generate Substitution button. The resulting substitution string will be written to the Indigo events log. Note: not 
-  all devices will have values suited for substitutions.
+#### Subscribe to Changes...
+Indigo supports the ability to "Subscribe to Changes" to capture information when Indigo elements are changed. This
+tool allows you to write these changes to the log. In order to use the tool, you must check the "Enable Subscribe to
+Changes" checkbox, and then you must enter a list of Indigo IDs for the devices and variables that you wish to track.
+Multitool will then log all changes to the tracked items to the Indigo Events log. It is recommended that you uncheck
+the "Enable Subscribe to Changes" checkbox when you are not actively using the tool to reduce the amount of traffic
+between the server and the plugin. The list of IDs will be retained even if you have disabled the tool.
+
+#### Substitution Generator...
+Selecting the _**Substitution Generator**_ will cause a dialog box to open which contains two dropdown lists: 1) a
+list of available Indigo devices and variables and a list of available values for that device or variable (note that
+Indigo variables have only one value). After selecting the device or variable and value to substitute, click the
+Generate Substitution button. The resulting substitution string will be written to the Indigo events log. Note: not
+all devices will have values suited for substitutions.
 
     Indigo Device Substitution: %%d:679433874:windStringMetric%%
 
-  > [!IMPORTANT]
-  > The Substitution Generator menu item was deprecated with Indigo `2024.1.0` and plugin version `2024.1.0`.
+> [!IMPORTANT]
+> The Substitution Generator menu item was deprecated with Indigo `2024.1.0` and plugin version `2024.1.0`.

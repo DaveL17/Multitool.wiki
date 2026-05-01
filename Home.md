@@ -4,12 +4,11 @@
 An eclectic set of tools and reports for the Indigo Smart Home Software platform.
 
 #### Usage
-  The Multitool Plugin provides access an eclectic array of tools to do such things as print server 
-  status information to the log, or "Object Dictionary" which prints information about the selected object (action, 
-  device, etc.)
+The Multitool Plugin provides access to an eclectic array of tools to do such things as print server status
+information to the log, or "Object Dictionary" which prints information about the selected object (action, device, etc.)
 
-  When installed, the plugin doesn't use any Indigo system resources unless called upon by the user. The plugin may 
-  require access to the Internet depending on the tool used; however, most functions of the plugin don't require it.
-  Starting with plugin version 2024.1, one external dependency will be installed with the plugin which is called 
-  python-dotenv. This dependency is only needed for development and testing and has no effect on regular use of the 
-  plugin.
+When installed, the plugin doesn't use any Indigo system resources unless called upon by the user. The plugin may
+require access to the Internet depending on the tool used; however, most functions of the plugin don't require it.
+Starting with plugin version 2024.1, one external dependency will be installed with the plugin which is called
+python-dotenv. This dependency is only needed for development and testing and has no effect on regular use of the
+plugin.
