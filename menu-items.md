@@ -260,6 +260,24 @@ the tool. Selecting the Execute button will cause the plugin to examine the curr
 contain error messages. The parsed list of error messages will be written to a new file within the Indigo logs folder
 called `error_inventory.txt`.
 
+#### Find Object by ID
+Selecting the _**Find Object by ID**_ menu item will cause a dialog box to open which contains a text field. Enter one
+or more Indigo ID numbers (separated by commas) and click the <kbd>Find</kbd> button. The plugin will search all
+Indigo object types — Devices, Variables, Action Groups, Control Pages, Triggers, and Schedules, including their
+folders — and print a report to the Indigo Events Log identifying which object type(s) each ID belongs to.
+
+Note that Indigo does not guarantee that an ID is unique across all object types, so a single ID may appear under more
+than one object type. IDs that are not found in any collection are reported as not found, and non-integer values are
+flagged as invalid.
+
+    Find Object by ID
+    ══════════════════════════════════════════════════
+    ID 68663020      indigo.Device  (My Thermostat)
+    ID 1476713640    indigo.Device Folder  (Climate)
+    ID 999999999     [not found in any object type]
+    ID abc           [invalid — not an integer]
+    ══════════════════════════════════════════════════
+
 #### Lorem Ipsum
 Selecting the _**Lorem Ipsum**_ menu item will cause a dialog box to appear where you can select among three options:
 
