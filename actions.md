@@ -81,6 +81,26 @@ results of the test are output to the Indigo Events log, and are not retained.
 The Update Network Quality Device action item is required in order to cause any configured Network Quality Devices to
 update their states.
 
+### Backup Indigo Database
+The "Backup Indigo Database" action creates a verified backup of the live Indigo database. It duplicates the current
+database to a temporary location, confirms the duplicate is stable by reading it twice, saves the verified copy to
+the folder you specify under a dated filename (for example, `myDatabase backup 2026 09 16` plus your database's file
+extension), and confirms the saved file matches the duplicate before finishing. If a backup with that name already
+exists (for example, if you run more than one backup on the same day), a sequence number is appended, e.g.
+`myDatabase backup 2026 09 16 (01)`.
+
+The "Backup Folder" field is the destination folder for backup files. It is created automatically if it doesn't
+already exist, and it supports Indigo substitutions (for example, if the destination path is stored in an Indigo
+variable, use `%%v:12345678%%`). The "Backup Folder" value also has any wrapping quote or backtick characters
+(`'`, `"`, or `` ` ``) stripped automatically, so pasting a quoted path won't break the backup.
+
+The "Backups to Retain" field is the number of backup files to keep for this database (a whole number greater than
+zero; the default is `5`). Older backups beyond that count are deleted automatically after a successful backup.
+
+The original database file is only ever read, never modified, by this action.
+
+The "Backup Indigo Database" action item was added with v2025.2.9 of the plugin.
+
 ### Test Action Return
 The "Test Action Return" action is an action that can be used to test a call to a plugin action and test reply values
 to that call (the "Test Action Return" action is hidden in Indigo's UI, so it won't appear in Action menus). It is
