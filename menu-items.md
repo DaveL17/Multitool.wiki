@@ -153,6 +153,16 @@ Indigo Events Log. This information is helpful when reporting bugs.
 
 ---
 
+#### Backup Indigo Database...
+Selecting the _**Backup Indigo Database**_ menu item will open a dialog box confirming that a verified backup of the
+current Indigo database will be saved to your desktop. Unlike simply copying the database file yourself, this tool
+double-checks the soundness of the backup (by duplicating the database, reading the duplicate twice to confirm it is
+stable, saving it, and then re-reading the saved file to confirm it matches) and automatically names the file so it
+won't overwrite an existing backup made earlier the same day. It's intended for developers who need to make ad hoc
+backups during a development cycle; unlike the "Backup Indigo Database" action, backups made from this menu item are
+not pruned, so every backup you make is kept until you delete it yourself. See also the
+[Backup Indigo Database action](actions#backup-indigo-database).
+
 #### Color Picker...
 Selecting the _**Color Picker**_ menu item will cause a dialog box to open which displays the Indigo color selector
 tool. Click on the tool to open the OS X color selector, select any color, and click Execute. The plugin will print
