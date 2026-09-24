@@ -25,10 +25,10 @@ work with simple Python logic:
         # do something
 
 ### Network Ping Device Actions
-To initiate a network ping, create a new Indigo Action Group, select the Network Ping Report action under the
-Multitool Actions menu, and select the Network Ping Device you want to run. Once the Action item is created, you can
-then call it as a part of a broader automation scheme where the device/action combo can be used to establish whether
-a target resource is available.
+To initiate a network ping, create a new Indigo Action Group, select the Update Network Ping Device action (filed
+under the "Network Ping Report Actions" category in the Multitool Actions menu), and select the Network Ping Device
+you want to run. Once the Action item is created, you can then call it as a part of a broader automation scheme where
+the device/action combo can be used to establish whether a target resource is available.
 
 If you want to test a target resource at regular intervals, create an Action within an Indigo Schedule.
 

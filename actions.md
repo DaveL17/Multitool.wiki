@@ -39,9 +39,9 @@ The `Formula` field also supports Indigo substitutions. Therefore, constructions
 The "Modify Numeric Variable" action item was added with v1.0.26 of the plugin.
 
 ### Modify Time Variable
-The "Modify Time Variable" action item is used to change the value of Indigo variables that have a POSIX timestamp
-format. In other words, the plugin is expecting the value of the variable to match this format:
-`2019-11-20 13:14:15.123456` Any other time or date format will not be accepted.
+The "Modify Time Variable" action item is used to change the value of Indigo variables that hold a timestamp. The
+plugin is expecting the value of the variable to match this exact format:
+`2019-11-20 13:14:15.123456` (`YYYY-MM-DD HH:MM:SS.ffffff`). Any other time or date format will not be accepted.
 
 You can indicate whether you would like the modifiers to be added to or subtracted from the variable value. The
 default modifier is addition.
@@ -91,8 +91,8 @@ exists (for example, if you run more than one backup on the same day), a sequenc
 
 The "Backup Folder" field is the destination folder for backup files. It is created automatically if it doesn't
 already exist, and it supports Indigo substitutions (for example, if the destination path is stored in an Indigo
-variable, use `%%v:12345678%%`). The "Backup Folder" value also has any wrapping quote or backtick characters
-(`'`, `"`, or `` ` ``) stripped automatically, so pasting a quoted path won't break the backup.
+variable, use `%%v:12345678%%`). Only surrounding whitespace is stripped from this value — don't wrap the path in
+quotes or backticks, as they'll be treated as part of the folder name.
 
 The "Backups to Retain" field is the number of backup files to keep for this database (a whole number greater than
 zero; the default is `5`). Older backups beyond that count are deleted automatically after a successful backup.
@@ -112,6 +112,11 @@ The action expects a `return_value` parameter which designates the type of retur
 A note about collections: by definition, any collections returned as a result of an `indigo.executeAction` call will
 either be an `indigo.Dict` or `indigo.List`. As a result, a call for a `tuple` return value will return an
 `indigo.List` object.
+
+> [!IMPORTANT]
+> "Test Action Return" only works when called in-process via `indigo.executeAction()`, as shown below. It is **not**
+> wired up to handle calls made through the Indigo Web Server's HTTP API (`/message/PLUGINID/ACTIONID/`) — IWS
+> doesn't inject a `return_value` prop for that path, so an HTTP call to this action will fail.
 
 #### Call Using `indigo.executeAction`:
 Calling the "Test Action Return" action from code is straightforward:

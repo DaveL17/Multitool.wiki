@@ -48,11 +48,11 @@ Selecting the _**About Indigo**_ menu item will cause Indigo status information 
 information will look something like this:
 
     =================================================== Indigo Status Information ====================================================
-    Server Version: 2022.1.0
-    API Version: 3.0
+    Server Version: 2024.2.0
+    API Version: 3.6
     Server IP Address: localhost
-    Install Path: /Library/Application Support/Perceptive Automation/Indigo 7
-    Database: /Library/Application Support/Perceptive Automation/Indigo 7/Databases/development environment.indiDb/development environment
+    Install Path: /Library/Application Support/Perceptive Automation/Indigo 2024.2
+    Database: /Library/Application Support/Perceptive Automation/Indigo 2024.2/Databases/development environment.indiDb/development environment
     Port Number: 1176
     Latitude and Longitude: 12.3456789/-23.4567890
     Connection Good.
@@ -87,11 +87,11 @@ written to the event log. The result is printed in its original order and also a
 find path elements.)
 
     ====================================================== Current System Path =======================================================
-    /Library/Application Support/Perceptive Automation/Indigo 7/Plugins/Multitool.indigoPlugin/Contents/Server Plugin
-    /Applications/PyCharm.app/Contents/debug-eggs/pycharm-debug.egg
-    /Library/Application Support/Perceptive Automation/Indigo 7/IndigoPluginHost.app/Contents/PlugIns
-    /Library/Python/2.7/site-packages/BeautifulSoup-3.2.1-py2.7.egg
-    /Library/Python/2.7/site-packages/simplejson-3.6.5-py2.7-macosx-10.9-intel.egg
+    /Library/Application Support/Perceptive Automation/Indigo 2024.2/Plugins/Multitool.indigoPlugin/Contents/Server Plugin
+    /Library/Application Support/Perceptive Automation/Indigo 2024.2/IndigoPluginHost.app/Contents/PlugIns
+    /Library/Frameworks/Python.framework/Versions/3.13/bin
+    /usr/local/bin
+    /usr/bin
     (etc.)
 
 ##### Indigo Inventory
@@ -100,28 +100,29 @@ Actions, etc.) to be printed to the Indigo Events Log.
 
 ##### Plugin Inventory
 Selecting the _**Plugin Inventory**_ menu item will cause a list of installed plugins to be written to the Indigo
-event log. The list contains all installed plugins, with enabled plugins listed first.
+event log. The list contains all installed plugins, with enabled plugins listed first (disabled plugins are marked
+`[Disabled]`).
 
-    ======================================================= Installed Plugins ========================================================
-    ('com.fogbert.indigoplugin.multitool', 'Multitool')
-    ('com.perceptiveautomation.indigoplugin.airfoilpro', 'Airfoil Pro [Disabled]')
-    ('com.fogbert.indigoplugin.announcements', 'Announcements [Disabled]')
-    ('com.fogbert.indigoplugin.bikeShare', 'Bike Share [Disabled]')
-    ('com.perceptiveautomation.indigoplugin.easydaq-usb-relay-cards', 'EasyDAQ Relay Card [Disabled]')
-    ('com.fogbert.indigoplugin.GhostXML', 'GhostXML [Disabled]')
-    ('com.indigodomo.indigoserver', 'Global Property Manager [Disabled]')
-    ('com.fogbert.indigoplugin.groupedDevicePlugin', 'Grouped Device [Disabled]')
-    ('com.perceptiveautomation.indigoplugin.growl', 'Growl [Disabled]')
-    ('com.perceptiveautomation.indigoplugin.iCalAlarmProcessor', 'iCal Alarm Processor [Disabled]')
-    ('com.perceptiveautomation.indigoplugin.itunes', 'iTunes [Disabled]')
+    ================================================== Installed Plugins ===================================================
+    Plugin Name                                 Plugin Identifier
+    ==========================================================================================================================
+    Multitool                                   com.fogbert.indigoplugin.multitool
+    Airfoil Pro [Disabled]                      com.perceptiveautomation.indigoplugin.airfoilpro
+    Announcements [Disabled]                    com.fogbert.indigoplugin.announcements
+    Bike Share [Disabled]                       com.fogbert.indigoplugin.bikeShare
+    EasyDAQ Relay Card [Disabled]                com.perceptiveautomation.indigoplugin.easydaq-usb-relay-cards
+    GhostXML [Disabled]                         com.fogbert.indigoplugin.GhostXML
+    ================================================ Code Credit: Autolog ===================================================
 
 ##### Plugins Online
 Selecting the _**Plugins Online**_ menu item will cause a list of currently enabled plugins to be written to the
 Indigo event log. The list contains useful process information.
 
-    =============================== Running Plugins ================================
-    501   991   990   0 Tue07AM ??         3:01.27 /Library/Application Support/Perceptive Automation/Indigo 7/IndigoPluginHost.app/Contents/MacOS/IndigoPluginHost -p1176 -f.Action Collection.indigoPlugin
-    501  8643   990   0  6:50AM ??         0:02.12 /Library/Application Support/Perceptive Automation/Indigo 7/IndigoPluginHost.app/Contents/MacOS/IndigoPluginHost -p1176 -fMultitool.indigoPlugin
+    ============================================== Running Plugins (/bin/ps -ef) ===============================================
+      uid - pid - parent pid - recent CPU usage - process start time - controlling tty - elapsed CPU usage - associated command
+    ================================================================================================================================
+    501   991   990   0 Tue07AM ??         3:01.27 /Library/Application Support/Perceptive Automation/Indigo 2023.2/IndigoPluginHost.app/Contents/MacOS/IndigoPluginHost -p1176 -f.Action Collection.indigoPlugin
+    501  8643   990   0  6:50AM ??         0:02.12 /Library/Application Support/Perceptive Automation/Indigo 2023.2/IndigoPluginHost.app/Contents/MacOS/IndigoPluginHost -p1176 -fMultitool.indigoPlugin
 
 ##### Pip Freeze
 Selecting the _**Pip Freeze**_ menu item will cause a `pip3 freeze` report to be output to the Indigo event log.
@@ -142,12 +143,12 @@ Indigo Events Log. This information is helpful when reporting bugs.
 
      Multitool                     =================================================== Plugin Environment Information ====================================================
                                    Plugin name:                    Multitool
-                                   Plugin version:                 2022.1.4
+                                   Plugin version:                 2025.2.13
                                    Plugin ID:                      com.fogbert.indigoplugin.multitool
-                                   Indigo version:                 2022.1.1
-                                   Architecture:                   x86_64
-                                   Python version:                 3.10.2 (v3.10.2:a58ebcc701, Jan 13 2022, 14:50:16) [Clang 13.0.0 (clang-1300.0.29.30)]
-                                   Mac OS Version:                 12.4
+                                   Indigo version:                 2024.2.0
+                                   Architecture:                   arm64
+                                   Python version:                 3.13.9 (v3.13.9:8183fa5e3f7, Oct 14 2025, 10:27:13) [Clang 16.0.0 (clang-1600.0.26.6)]
+                                   Mac OS Version:                 15.1
                                    Process ID:                     24439
                                    =======================================================================================================================================
 
@@ -320,13 +321,9 @@ After selecting the desired output, click Execute and the requested text will be
 
 The Lorem Ipsum tool is based on the Python `lorem` library. Credit: https://github.com/sfischer13/python-lorem
 
-#### Man Page...
-Selecting the _**Man Page...**_ menu item will cause a dialog box to appear where you can enter terminal commands;
-clicking on the <kbd>Execute</kbd> button will cause the corresponding man page to appear. Use cautiously as there is
-no filtering for invalid commands.
-
-> [!IMPORTANT]
-> The Man Page tool has been deprecated because macOS no longer supports scripting its display.
+#### Man Page... \[Removed in v2023.1.0\]
+The Man Page tool let you enter a terminal command and have its man page displayed. It was removed entirely (not
+just hidden) because macOS no longer supports scripting its display — there is no replacement.
 
 #### Methods-Indigo Base... and Methods - Plugin Base...
 Selecting the _**Method Signature**_ menu item will cause a dialog box to open which displays a dropdown list of all
@@ -516,14 +513,7 @@ Multitool will then log all changes to the tracked items to the Indigo Events lo
 the "Enable Subscribe to Changes" checkbox when you are not actively using the tool to reduce the amount of traffic
 between the server and the plugin. The list of IDs will be retained even if you have disabled the tool.
 
-#### Substitution Generator...
-Selecting the _**Substitution Generator**_ will cause a dialog box to open which contains two dropdown lists: 1) a
-list of available Indigo devices and variables and a list of available values for that device or variable (note that
-Indigo variables have only one value). After selecting the device or variable and value to substitute, click the
-Generate Substitution button. The resulting substitution string will be written to the Indigo events log. Note: not
-all devices will have values suited for substitutions.
-
-    Indigo Device Substitution: %%d:679433874:windStringMetric%%
-
-> [!IMPORTANT]
-> The Substitution Generator menu item was deprecated with Indigo `2024.1.0` and plugin version `2024.1.0`.
+#### Substitution Generator... \[Removed in v2024.1.0\]
+The Substitution Generator tool built an Indigo substitution string (e.g. `%%d:679433874:windStringMetric%%`) from a
+picked device/variable and value. It was removed because Indigo `2024.1.0` added native support for building
+substitution strings, making the tool redundant — there is no plugin replacement.
